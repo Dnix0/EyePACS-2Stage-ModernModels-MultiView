@@ -1,0 +1,56 @@
+{
+  "source_file": "manifest_patient_splits_cached384_exact_png.csv",
+  "source_rows": 35126,
+  "source_columns": [
+    "image",
+    "image_path",
+    "patient_id",
+    "eye",
+    "dr_grade",
+    "label_geq1",
+    "label_geq2",
+    "file_exists",
+    "split",
+    "original_image_path",
+    "cached_preprocess"
+  ],
+  "new_rows": 35126,
+  "new_columns_added": [
+    "stage1_target_geq1",
+    "stage2_eligible",
+    "stage2_target_geq2",
+    "direct_target_geq2",
+    "manifest_version",
+    "split_version",
+    "label_definition_version",
+    "preprocessing_version"
+  ],
+  "split_values": [
+    "external_holdout",
+    "internal_test",
+    "train",
+    "val"
+  ],
+  "grade_values": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "patients_total": 17563,
+  "row_count_difference": 0,
+  "patient_overlap_count": 0,
+  "image_duplicate_rows": 0,
+  "patient_eye_duplicate_rows": 0,
+  "original_label_geq1_mismatch_count": 0,
+  "original_label_geq2_mismatch_count": 0,
+  "new_stage1_mismatch_count": 0,
+  "new_stage2_eligible_mismatch_count": 0,
+  "new_stage2_target_mismatch_count": 0,
+  "new_direct_mismatch_count": 0,
+  "stage2_grade0_rows_in_derived_file": 0,
+  "file_exists_false_count_as_recorded": 0,
+  "protected_splits_not_used_for_modeling": true,
+  "decision": "PASS"
+}

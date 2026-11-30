@@ -1,0 +1,97 @@
+{
+  "audit": {
+    "decision": "PASS",
+    "n": 7026,
+    "seeds": [
+      42,
+      1234,
+      2025
+    ],
+    "stage1_threshold": 0.3336713338891664,
+    "stage2_threshold": 0.4522575040658315,
+    "soft_threshold": 0.4578490982931047,
+    "ensemble": {
+      "stage1": "equal mean of three seed probabilities",
+      "stage2": "equal mean of three seed probabilities",
+      "hard": "thresholded mean Stage 1 AND thresholded mean Stage 2",
+      "soft": "mean Stage 1 probability multiplied by mean Stage 2 probability"
+    },
+    "alignment": {
+      "seed42_vs_seed1234": {
+        "image": true,
+        "patient_id": true,
+        "eye": true,
+        "dr_grade": true,
+        "direct_target_geq2": true,
+        "stage1_target_geq1": true,
+        "stage2_eligible": true
+      },
+      "seed42_vs_seed2025": {
+        "image": true,
+        "patient_id": true,
+        "eye": true,
+        "dr_grade": true,
+        "direct_target_geq2": true,
+        "stage1_target_geq1": true,
+        "stage2_eligible": true
+      }
+    },
+    "input_sha256": {
+      "42": "f567df145132979f6ced0bf1b7720ab3b5417a11fd0995be8a6a0db42d7d0f5a",
+      "1234": "c2699e0def3157aacdbb6b42af56a2cac27e582f7877df86f5b9c43f4ecdd530",
+      "2025": "356b38578d5c4697fed4d574335fc146e99c5f6b2aa01264a5631445fd48274d"
+    },
+    "internal_access": false,
+    "external_access": false
+  },
+  "hard_cascade": {
+    "threshold": null,
+    "n": 7026,
+    "accuracy": 0.919442072302875,
+    "precision": 0.7734159779614325,
+    "recall": 0.825735294117647,
+    "specificity": 0.9419343452170844,
+    "f1": 0.798719772403983,
+    "tn": 5337,
+    "fp": 329,
+    "fn": 237,
+    "tp": 1123,
+    "auroc": null,
+    "brier": null,
+    "nll": null,
+    "grade2_recall": 0.7803030303030303,
+    "grade3_recall": 0.9872611464968153,
+    "grade4_recall": 0.9795918367346939,
+    "patient_n": 3513,
+    "patient_recall": 0.8537200504413619,
+    "patient_fn": 116
+  },
+  "soft_product": {
+    "threshold": 0.4578490982931047,
+    "n": 7026,
+    "accuracy": 0.932820950754341,
+    "precision": 0.8769100169779287,
+    "recall": 0.7595588235294117,
+    "specificity": 0.9744087539710554,
+    "f1": 0.814026792750197,
+    "tn": 5521,
+    "fp": 145,
+    "fn": 327,
+    "tp": 1033,
+    "auroc": 0.9527036917838084,
+    "brier": 0.05260419612246119,
+    "nll": 0.18886744605032987,
+    "grade2_recall": 0.7045454545454546,
+    "grade3_recall": 0.9681528662420382,
+    "grade4_recall": 0.9319727891156463,
+    "patient_n": 3513,
+    "patient_recall": 0.7944514501891551,
+    "patient_fn": 163
+  },
+  "error_propagation": {
+    "referable_total": 1360,
+    "stage1_dropped_referable": 184,
+    "stage1_dropped_grade2": 179,
+    "stage2_fn_after_stage1_pass": 53
+  }
+}

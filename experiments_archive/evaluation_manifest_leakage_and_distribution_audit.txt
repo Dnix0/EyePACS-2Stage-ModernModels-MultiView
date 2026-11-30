@@ -1,0 +1,23 @@
+PATIENT OVERLAP
+train val 0
+train internal_test 0
+train external_holdout 0
+val internal_test 0
+val external_holdout 0
+internal_test external_holdout 0
+
+POSITIVE IMAGE COUNTS
+                  count   sum
+split                        
+external_holdout   3514   695
+internal_test      3514   680
+train             21072  4138
+val                7026  1360
+
+GRADE COUNTS
+dr_grade              0     1     2    3    4
+split                                        
+external_holdout   2592   227   546   88   61
+internal_test      2606   228   555   81   44
+train             15478  1456  3135  547  456
+val                5134   532  1056  157  147

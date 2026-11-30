@@ -1,0 +1,128 @@
+{
+  "decision": "PASS",
+  "input_paths": {
+    "maxvit": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\evaluation_external_messidor2_20261024\\MAXVIT_MESSIDOR2_PREDICTIONS.csv",
+    "swinv2_sv": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\evaluation_external_messidor2_20261024\\SWINV2_MESSIDOR2_PREDICTIONS.csv",
+    "proposed": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\evaluation_external_messidor2_proposed_locked_v1\\PROPOSED_EQUAL_50_50_MESSIDOR2_LOCKED_PREDICTIONS.csv"
+  },
+  "n": 1744,
+  "patients": 874,
+  "thresholds_new2": {
+    "n1": 0.42719353238741553,
+    "n2": 0.47837778429190314,
+    "ns": 0.5018836329709694
+  },
+  "paired": {
+    "Hard": {
+      "image": {
+        "correction": 136,
+        "harm": 64,
+        "net": 72,
+        "mcnemar_exact_p": 3.904467779916419e-07
+      },
+      "patient": {
+        "n": 874,
+        "correction": 66,
+        "harm": 40,
+        "net": 26,
+        "mcnemar_exact_p": 0.01477941051703841,
+        "bootstrap_f1_diff_mean": 0.0855813571238266,
+        "bootstrap_f1_diff_ci95": [
+          0.04390468871293263,
+          0.1276974057335628
+        ]
+      },
+      "grade0": {
+        "n": 1017,
+        "new2_positive": 3,
+        "proposed_positive": 22,
+        "correction": 1,
+        "harm": 20
+      },
+      "grade1": {
+        "n": 270,
+        "new2_positive": 6,
+        "proposed_positive": 50,
+        "correction": 0,
+        "harm": 44
+      },
+      "grade2": {
+        "n": 347,
+        "new2_positive": 174,
+        "proposed_positive": 302,
+        "correction": 128,
+        "harm": 0
+      },
+      "grade3": {
+        "n": 75,
+        "new2_positive": 73,
+        "proposed_positive": 75,
+        "correction": 2,
+        "harm": 0
+      },
+      "grade4": {
+        "n": 35,
+        "new2_positive": 29,
+        "proposed_positive": 34,
+        "correction": 5,
+        "harm": 0
+      }
+    },
+    "Soft": {
+      "image": {
+        "correction": 143,
+        "harm": 10,
+        "net": 133,
+        "mcnemar_exact_p": 2.698577465882623e-31
+      },
+      "patient": {
+        "n": 874,
+        "correction": 78,
+        "harm": 8,
+        "net": 70,
+        "mcnemar_exact_p": 1.5235832099273424e-15,
+        "bootstrap_f1_diff_mean": 0.20179910462885003,
+        "bootstrap_f1_diff_ci95": [
+          0.15816405886117488,
+          0.2512898081900765
+        ]
+      },
+      "grade0": {
+        "n": 1017,
+        "new2_positive": 0,
+        "proposed_positive": 2,
+        "correction": 0,
+        "harm": 2
+      },
+      "grade1": {
+        "n": 270,
+        "new2_positive": 2,
+        "proposed_positive": 10,
+        "correction": 0,
+        "harm": 8
+      },
+      "grade2": {
+        "n": 347,
+        "new2_positive": 107,
+        "proposed_positive": 238,
+        "correction": 131,
+        "harm": 0
+      },
+      "grade3": {
+        "n": 75,
+        "new2_positive": 71,
+        "proposed_positive": 75,
+        "correction": 4,
+        "harm": 0
+      },
+      "grade4": {
+        "n": 35,
+        "new2_positive": 26,
+        "proposed_positive": 34,
+        "correction": 8,
+        "harm": 0
+      }
+    }
+  },
+  "external_label_selection": false
+}

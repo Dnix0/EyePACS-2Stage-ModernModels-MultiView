@@ -1,0 +1,1 @@
+V4 retains all V3 fixes and adds Hard and Soft Two-Stage Ensemble-2 to Internal-test metrics, patient-max metrics, paired bootstrap, correction-harm, and row predictions. It applies only the Validation-locked Stage 1, Stage 2, and Soft thresholds recorded in ENSEMBLE2_AUDIT_AND_LOCK. No Internal-test threshold selection or weight optimization is performed.

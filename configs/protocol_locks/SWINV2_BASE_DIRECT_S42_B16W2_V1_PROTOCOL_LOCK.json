@@ -1,0 +1,22 @@
+{
+  "protocol": "SWINV2_BASE_DIRECT_S42_B16W2_V1",
+  "model": "swinv2_base_window12to16_192to256.ms_in22k_ft_in1k",
+  "task": "Direct Grade 0-1 vs Grade 2-4",
+  "seed": 42,
+  "input_size": 256,
+  "batch_size": 16,
+  "workers": 2,
+  "precision": "BF16",
+  "optimizer": "AdamW",
+  "learning_rate": 0.00005,
+  "weight_decay": 0.05,
+  "warmup_epochs": 5,
+  "max_epochs": 50,
+  "patience": 10,
+  "drop_path": 0.2,
+  "loss": "BCEWithLogitsLoss raw binary targets",
+  "checkpoint_selection": "Validation F1",
+  "threshold_policy": "exact unique probability; F1 then Recall then lower threshold",
+  "protected_internal_access": false,
+  "protected_external_access": false
+}

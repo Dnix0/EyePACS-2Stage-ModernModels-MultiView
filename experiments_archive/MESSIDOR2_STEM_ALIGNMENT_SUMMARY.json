@@ -1,0 +1,30 @@
+{
+  "decision": "PASS_STEM_ALIGNMENT",
+  "actual_images": 1748,
+  "grade_rows": 1748,
+  "pair_images": 1748,
+  "actual_unique_stems": 1748,
+  "grade_unique_stems": 1748,
+  "pair_unique_stems": 1748,
+  "actual_duplicate_stems": 0,
+  "grade_duplicate_stems": 0,
+  "pair_duplicate_stems": 0,
+  "actual_not_in_grades": 0,
+  "grades_not_in_actual": 0,
+  "actual_not_in_pairs": 0,
+  "pairs_not_in_actual": 0,
+  "matched_image_path": 1748,
+  "matched_pair": 1748,
+  "primary_eligible": 1744,
+  "primary_positive_geq2": 457,
+  "primary_negative_lt2": 1287,
+  "eligible_patients": 874,
+  "grade_counts": {
+    "0": 1017,
+    "1": 270,
+    "2": 347,
+    "3": 75,
+    "4": 35
+  },
+  "output_manifest": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\MESSIDOR2_EXTERNAL_MANIFEST_STEM_ALIGNED.csv"
+}

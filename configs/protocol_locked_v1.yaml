@@ -1,0 +1,46 @@
+project: EyePACS_2Stage_ModernModels_MultiView
+manifest: data/manifests/manifest_patient_splits_cached384_exact_png_2stage_v1.csv
+image_size: 384
+splits:
+  train: train
+  validation: val
+  internal_test: internal_test
+  external_holdout: external_holdout
+protected_split_access: false
+tasks:
+  direct:
+    target_column: direct_target_geq2
+    eligible_column: null
+  stage1:
+    target_column: stage1_target_geq1
+    eligible_column: null
+  stage2:
+    target_column: stage2_target_geq2
+    eligible_column: stage2_eligible
+seeds: [42, 1234, 2025]
+primary_pilot_seed: 42
+checkpoint_selection: validation_f1
+threshold_selection_split: val
+temperature_scaling_split: val
+prediction_keys:
+  - y_true
+  - y_prob
+  - y_pred
+  - patient_id
+  - eye
+  - dr_grade
+  - image_name
+  - image_path
+resume_required_state:
+  - model
+  - optimizer
+  - scheduler
+  - amp_scaler
+  - epoch
+  - best_metrics
+  - early_stopping
+  - history
+  - python_rng
+  - numpy_rng
+  - torch_cpu_rng
+  - torch_cuda_rng

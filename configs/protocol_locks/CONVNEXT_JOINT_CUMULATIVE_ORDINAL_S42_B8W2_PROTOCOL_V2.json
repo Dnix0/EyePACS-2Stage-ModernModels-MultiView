@@ -1,0 +1,27 @@
+{
+  "protocol": "CONVNEXT_JOINT_CUMULATIVE_ORDINAL_S42_B8W2_V2",
+  "purpose": "One-change full Seed42 comparison against completed B4W4 baseline",
+  "physical_batch": 8,
+  "workers": 2,
+  "seed": 42,
+  "input_size": 384,
+  "precision": "bfloat16",
+  "head_lr": 5e-05,
+  "backbone_lr": 5e-06,
+  "weight_decay": 0.0001,
+  "selection_rule": "best Validation Grade>=2 F1",
+  "protected_test_access": false,
+  "rationale": {
+    "batch": "B8 is the throughput/VRAM knee. B12 was only about 1.06% faster in isolated GPU steps while using about 2.58 GB more VRAM.",
+    "workers": "At B8, W2 loader throughput was 213.35 images/s versus isolated GPU training throughput 49.40 images/s. W2 therefore supplies more than four times the required rate; W4/W8 consume more CPU processes without an expected end-to-end gain."
+  },
+  "locked_no_changes": [
+    "learning rates",
+    "loss weights",
+    "augmentation",
+    "warmup",
+    "patience",
+    "maximum epochs",
+    "threshold selection rule"
+  ]
+}

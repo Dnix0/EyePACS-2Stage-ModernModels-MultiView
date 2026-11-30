@@ -1,0 +1,8 @@
+
+PATH= D:\aptos2019-vst-retinex-mild-processed\manifest.csv
+SHAPE= (3662, 4)
+COLUMNS= ['image_id', 'image_path', 'label', 'source']
+
+PATH= D:\aptos2019-vst-retinex-processed\manifest.csv
+SHAPE= (3662, 4)
+COLUMNS= ['image_id', 'image_path', 'label', 'source']

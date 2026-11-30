@@ -1,0 +1,43 @@
+{
+  "protocol": "MODERN5_DIRECT_S42_V1",
+  "date_locked": "2026-10-04",
+  "task": "direct",
+  "endpoint": "Grade 0-1 vs Grade 2-4 referable DR",
+  "seed": 42,
+  "models": [
+    "convnextv2_base",
+    "deit3_base_384",
+    "swinv2_base_384",
+    "maxvit_tiny_384",
+    "visionlstm2_tiny_384"
+  ],
+  "image_size": 384,
+  "physical_batch_size": 4,
+  "workers": 4,
+  "epochs": 25,
+  "learning_rate": 0.00005,
+  "weight_decay": 0.0001,
+  "early_stopping_patience": 10,
+  "loss": "BCEWithLogitsLoss",
+  "amp": true,
+  "grad_scaler_initial_scale": 32768.0,
+  "attention_policy": {
+    "deit3_base_384": "flash_sdp_off; mem_efficient_sdp_off; math_sdp_on",
+    "maxvit_tiny_384": "flash_sdp_off; mem_efficient_sdp_off; math_sdp_on"
+  },
+  "checkpoint_selection": "best validation F1",
+  "threshold_selection": "validation only",
+  "manifest": "data/manifests/manifest_patient_splits_cached384_exact_png_2stage_v1.csv",
+  "output_root": "outputs_modern5_direct_s42_v1",
+  "resume": "automatic from last.pth when present",
+  "protected_internal_test_access": false,
+  "external_holdout_access": false,
+  "pretraining_note": "Architecture-family comparison using each model's locked public pretrained checkpoint.",
+  "postpolicy_audit": {
+    "decision": "PASS",
+    "deit_probe_max_abs_diff": 0.0,
+    "deit_state_hash_equal": true,
+    "maxvit_probe_max_abs_diff": 0.0,
+    "maxvit_state_hash_equal": true
+  }
+}

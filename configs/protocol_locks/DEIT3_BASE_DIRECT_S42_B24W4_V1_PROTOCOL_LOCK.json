@@ -1,0 +1,21 @@
+{
+  "protocol": "DEIT3_BASE_DIRECT_S42_B24W4_V1",
+  "model": "deit3_base_patch16_224.fb_in22k_ft_in1k",
+  "task": "Grade 0-1 vs Grade 2-4 direct binary classification",
+  "seed": 42,
+  "input_size": 224,
+  "batch_size": 24,
+  "workers": 4,
+  "precision": "bfloat16",
+  "optimizer": "AdamW",
+  "learning_rate": 0.00005,
+  "min_learning_rate": 0.000001,
+  "weight_decay": 0.05,
+  "warmup_epochs": 5,
+  "max_epochs": 50,
+  "patience": 10,
+  "loss": "BCEWithLogitsLoss raw targets",
+  "checkpoint_selection": "Validation F1",
+  "protected_internal_access": false,
+  "protected_external_access": false
+}

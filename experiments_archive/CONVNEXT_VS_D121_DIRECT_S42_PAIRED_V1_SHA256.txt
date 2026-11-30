@@ -1,0 +1,2 @@
+5c53109cbb341e0f6653c96f1a9103c71cf28826c01da3f0cfe2dd417abd9598  /mnt/data/compare_convnext_vs_densenet121_direct_v1.py
+bd335107d6fba75b062f40834a57b47d46444daf3a72c8564efd4e3770585d82  /mnt/data/RUN_COMPARE_CONVNEXT_VS_D121_DIRECT_S42_PAIRED_V1.bat

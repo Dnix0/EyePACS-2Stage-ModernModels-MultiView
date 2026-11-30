@@ -1,0 +1,34 @@
+{
+  "protocol": "RETFOUND_MAE_NATURECFP_DIRECT_S42_B16W2_V2_RETINAL_CONSERVATIVE",
+  "source_runner": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\run_retfound_mae_naturecfp_direct_s42_b16w2_v1.py",
+  "source_sha256": "ab5a4b28f08d21039466e15d34ea29f86e940609e5dd933004c3afed656dcabc",
+  "generated_runner": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\run_retfound_mae_naturecfp_direct_s42_b16w2_v2_retinal_conservative.py",
+  "generated_sha256": "5aac823ed5f7104f2ce4e5ef02d733d8613b403a7071dd4001ce9aaf7e8e7d87",
+  "one_change_family": "augmentation_only",
+  "changes": [
+    "RandomResizedCrop scale 0.8-1.0 to 0.95-1.0 with ratio 0.95-1.05",
+    "remove RandAugment(2,9)",
+    "remove RandomErasing(0.25)",
+    "add mild ColorJitter brightness=0.10 contrast=0.10 saturation=0.05"
+  ],
+  "locked_unchanged": [
+    "seed42",
+    "B16W2",
+    "input224",
+    "BF16",
+    "AdamW",
+    "base_lr_5e-3",
+    "actual_lr_3.125e-4",
+    "weight_decay_0.05",
+    "layer_decay_0.65",
+    "warmup10",
+    "max_epochs50",
+    "patience10",
+    "drop_path0.2",
+    "label_smoothing0.1",
+    "threshold policy",
+    "train+validation only"
+  ],
+  "protected_internal_access": false,
+  "protected_external_access": false
+}

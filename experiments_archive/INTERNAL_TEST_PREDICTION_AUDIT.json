@@ -1,0 +1,54 @@
+{
+  "thresholds": {
+    "MaxViT": {
+      "direct": 0.6220002174377441,
+      "stage1": 0.5452351868152618,
+      "stage2": 0.49371708432833356,
+      "soft": 0.5127346391241462
+    },
+    "SwinV2": {
+      "direct": 0.2774730026721954,
+      "stage1": 0.43634122610092163,
+      "stage2": 0.5540198385715485,
+      "soft": 0.49537373481921065
+    }
+  },
+  "audit": {
+    "MaxViT": {
+      "rows": 3514,
+      "patients": 1757,
+      "duplicates": 0,
+      "positive": 680,
+      "grades": {
+        "0": 2606,
+        "1": 228,
+        "2": 555,
+        "3": 81,
+        "4": 44
+      },
+      "nan_probs": 0,
+      "range_ok": true
+    },
+    "SwinV2": {
+      "rows": 3514,
+      "patients": 1757,
+      "duplicates": 0,
+      "positive": 680,
+      "grades": {
+        "0": 2606,
+        "1": 228,
+        "2": 555,
+        "3": 81,
+        "4": 44
+      },
+      "nan_probs": 0,
+      "range_ok": true
+    },
+    "cross_model": {
+      "same_order": true,
+      "same_labels": true,
+      "same_patients": true,
+      "same_grades": true
+    }
+  }
+}

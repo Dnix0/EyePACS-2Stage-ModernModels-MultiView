@@ -1,0 +1,2 @@
+1279e1f7306cb0a27cf5dcfe82e72821a3f534d2891414dc7873aaee3634153e  /mnt/data/export_convnext_npz_for_upload_v1.py
+7d8cab60a49b6c1fca998d9d1b36fa3d60b2a74eacb2cfbd6414c4d358c4431b  /mnt/data/RUN_EXPORT_CONVNEXT_NPZ_FOR_UPLOAD_V1.bat

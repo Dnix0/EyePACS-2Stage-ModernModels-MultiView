@@ -1,0 +1,80 @@
+Project root: C:\Users\User\code\EyePACS_2Stage_ModernModels_MultiView
+Inventory rows: 555
+
+Completion matrix:
+convnext | cascade | 42 | unknown | metrics_or_audit
+convnext | direct | 42 | unknown | checkpoint, metrics_or_audit, other, predictions, script
+convnext | direct | 42 | validation | metrics_or_audit, predictions
+convnext | direct | unknown | unknown | script
+convnext | joint | 1234 | internal_or_test | predictions
+convnext | joint | 1234 | unknown | checkpoint, metrics_or_audit, other, script
+convnext | joint | 1234 | validation | predictions
+convnext | joint | 2025 | internal_or_test | predictions
+convnext | joint | 2025 | unknown | checkpoint, metrics_or_audit, other, script
+convnext | joint | 2025 | validation | predictions
+convnext | joint | 42 | internal_or_test | predictions
+convnext | joint | 42 | unknown | checkpoint, metrics_or_audit, other, script
+convnext | joint | 42 | validation | other
+convnext | joint | unknown | internal_or_test | metrics_or_audit, other, script
+convnext | joint | unknown | unknown | metrics_or_audit, other, script
+convnext | joint | unknown | validation | metrics_or_audit, other, script
+convnext | stage1 | 42 | unknown | checkpoint, metrics_or_audit, other, script
+convnext | stage1 | 42 | validation | metrics_or_audit, predictions
+convnext | stage1 | unknown | unknown | other, script
+convnext | stage1 | unknown | validation | script
+convnext | stage2 | 42 | unknown | checkpoint, metrics_or_audit, other, script
+convnext | stage2 | 42 | validation | metrics_or_audit, predictions
+convnext | stage2 | unknown | unknown | other, script
+convnext | unknown | 42 | unknown | metrics_or_audit, other, script
+convnext | unknown | unknown | unknown | checkpoint, metrics_or_audit, other, script
+convnext | unknown | unknown | validation | other, predictions, script
+densenet | direct | 42 | internal_or_test | checkpoint, metrics_or_audit, other, predictions
+densenet | direct | 42 | unknown | checkpoint, metrics_or_audit, other
+densenet | direct | 42 | validation | predictions
+densenet | stage1 | 42 | unknown | checkpoint, metrics_or_audit, other
+densenet | stage1 | 42 | validation | predictions
+densenet | stage2 | 42 | unknown | checkpoint, metrics_or_audit, other
+densenet | stage2 | 42 | validation | predictions
+densenet | unknown | unknown | internal_or_test | other
+maxvit | direct | 1234 | unknown | checkpoint, metrics_or_audit, other, script
+maxvit | direct | 1234 | validation | predictions
+maxvit | direct | 2025 | unknown | checkpoint, metrics_or_audit, other, script
+maxvit | direct | 2025 | validation | predictions
+maxvit | direct | 42 | unknown | checkpoint, metrics_or_audit, other, script
+maxvit | direct | 42 | validation | other, predictions
+maxvit | direct | unknown | unknown | metrics_or_audit, other, script
+maxvit | direct | unknown | validation | metrics_or_audit, other
+maxvit | joint | 42 | unknown | checkpoint, metrics_or_audit, other, script
+maxvit | joint | 42 | validation | predictions
+maxvit | joint | unknown | unknown | metrics_or_audit, other
+maxvit | stage1 | 42 | unknown | checkpoint, metrics_or_audit, other
+maxvit | stage1 | 42 | validation | predictions
+maxvit | stage2 | 42 | unknown | checkpoint, metrics_or_audit, other
+maxvit | stage2 | 42 | validation | predictions
+maxvit | unknown | 42 | unknown | other, script
+maxvit | unknown | 42 | validation | other
+maxvit | unknown | unknown | internal_or_test | metrics_or_audit, other, script
+maxvit | unknown | unknown | unknown | metrics_or_audit, other
+maxvit | unknown | unknown | validation | metrics_or_audit, other, predictions, script
+retfound | direct | 42 | unknown | checkpoint, metrics_or_audit, other, predictions, script
+retfound | direct | 42 | validation | predictions
+retfound | unknown | 42 | unknown | other
+retfound | unknown | unknown | train | checkpoint
+retfound | unknown | unknown | unknown | metrics_or_audit, other, predictions, script
+swinv2 | direct | 1234 | unknown | checkpoint, metrics_or_audit, other, script
+swinv2 | direct | 1234 | validation | predictions
+swinv2 | direct | 2025 | unknown | checkpoint, metrics_or_audit, other, script
+swinv2 | direct | 2025 | validation | predictions
+swinv2 | direct | 42 | unknown | checkpoint, metrics_or_audit, other, script
+swinv2 | direct | 42 | validation | other, predictions
+swinv2 | stage1 | 42 | unknown | checkpoint, metrics_or_audit, other
+swinv2 | stage1 | 42 | validation | predictions
+swinv2 | stage2 | 42 | unknown | checkpoint, metrics_or_audit, other
+swinv2 | stage2 | 42 | validation | predictions
+swinv2 | unknown | 42 | internal_or_test | other, predictions, script
+swinv2 | unknown | 42 | unknown | script
+swinv2 | unknown | 42 | validation | other
+swinv2 | unknown | unknown | internal_or_test | metrics_or_audit, other, predictions, script
+swinv2 | unknown | unknown | unknown | metrics_or_audit, other
+swinv2 | unknown | unknown | validation | metrics_or_audit, other, script
+vit | unknown | unknown | unknown | script

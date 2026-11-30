@@ -1,0 +1,156 @@
+{
+  "decision": "CONDITIONAL_GO",
+  "alignment": {
+    "rows": 7026,
+    "duplicate_manifest_rows": 0,
+    "grade_counts": {
+      "0": 5134,
+      "1": 532,
+      "2": 1056,
+      "3": 157,
+      "4": 147
+    }
+  },
+  "direct": {
+    "accuracy": 0.9187304298320523,
+    "precision": 0.8225674570727719,
+    "recall": 0.7397058823529412,
+    "specificity": 0.961701376632545,
+    "f1": 0.7789392179636082,
+    "tn": 5449,
+    "fp": 217,
+    "fn": 354,
+    "tp": 1006,
+    "auroc": 0.9272389744814269,
+    "pr_auc": 0.8489235962120627,
+    "brier": 0.06724238440335209
+  },
+  "real_cascade": {
+    "accuracy": 0.9019356675206376,
+    "precision": 0.7268424611223799,
+    "recall": 0.7904411764705882,
+    "specificity": 0.9286974938228026,
+    "f1": 0.7573089115885875,
+    "tn": 5262,
+    "fp": 404,
+    "fn": 285,
+    "tp": 1075
+  },
+  "delta": {
+    "accuracy": -0.016794762311414746,
+    "precision": -0.09572499595039197,
+    "recall": 0.05073529411764699,
+    "specificity": -0.03300388280974231,
+    "f1": -0.021630306375020725
+  },
+  "paired_patient_cluster_bootstrap_5000_95ci": {
+    "accuracy": {
+      "diff": -0.016794762311414746,
+      "lo": -0.02362653003131221,
+      "hi": -0.010105323085681683
+    },
+    "precision": {
+      "diff": -0.09572499595039197,
+      "lo": -0.11736008394293553,
+      "hi": -0.07408437704890806
+    },
+    "recall": {
+      "diff": 0.05073529411764699,
+      "lo": 0.03199245477399964,
+      "hi": 0.07000147492625372
+    },
+    "specificity": {
+      "diff": -0.03300388280974231,
+      "lo": -0.03966715291266265,
+      "hi": -0.026292484433003617
+    },
+    "f1": {
+      "diff": -0.021630306375020725,
+      "lo": -0.03803854189353801,
+      "hi": -0.0054195127834363995
+    }
+  },
+  "mcnemar_exact": {
+    "direct_correct_cascade_wrong": 322,
+    "direct_wrong_cascade_correct": 204,
+    "p": 3.022500511884628e-07
+  },
+  "error_propagation": {
+    "stage1_blocking_fn": 236,
+    "stage2_fn_after_pass": 49,
+    "grade0_stage1_pass": 379,
+    "grade0_final_fp": 284,
+    "grade1_final_fp": 120
+  },
+  "patient_level": {
+    "n_patients": 3513,
+    "direct": {
+      "accuracy": 0.8946769143182465,
+      "precision": 0.7687420584498094,
+      "recall": 0.7629255989911727,
+      "specificity": 0.9330882352941177,
+      "f1": 0.7658227848101266,
+      "tn": 2538,
+      "fp": 182,
+      "fn": 188,
+      "tp": 605
+    },
+    "cascade": {
+      "accuracy": 0.8687731283803017,
+      "precision": 0.6707818930041153,
+      "recall": 0.8221941992433796,
+      "specificity": 0.8823529411764706,
+      "f1": 0.7388101983002833,
+      "tn": 2400,
+      "fp": 320,
+      "fn": 141,
+      "tp": 652
+    },
+    "unilateral_n": 226,
+    "direct_unilateral_recall": 0.4469026548672566,
+    "cascade_unilateral_recall": 0.5486725663716814
+  },
+  "grade_detail": [
+    {
+      "grade": 0,
+      "n": 5134,
+      "direct_positive_rate": 0.030190884300740163,
+      "cascade_positive_rate": 0.05531749123490456,
+      "stage1_pass_rate": 0.07382158161277756,
+      "stage2_positive_rate": 0.48870276587456174
+    },
+    {
+      "grade": 1,
+      "n": 532,
+      "direct_positive_rate": 0.11654135338345864,
+      "cascade_positive_rate": 0.22556390977443608,
+      "stage1_pass_rate": 0.35150375939849626,
+      "stage2_positive_rate": 0.4943609022556391
+    },
+    {
+      "grade": 2,
+      "n": 1056,
+      "direct_positive_rate": 0.6846590909090909,
+      "cascade_positive_rate": 0.7395833333333334,
+      "stage1_pass_rate": 0.7840909090909091,
+      "stage2_positive_rate": 0.8958333333333334
+    },
+    {
+      "grade": 3,
+      "n": 157,
+      "direct_positive_rate": 0.9363057324840764,
+      "cascade_positive_rate": 0.9681528662420382,
+      "stage1_pass_rate": 0.9745222929936306,
+      "stage2_positive_rate": 0.9872611464968153
+    },
+    {
+      "grade": 4,
+      "n": 147,
+      "direct_positive_rate": 0.9251700680272109,
+      "cascade_positive_rate": 0.9659863945578231,
+      "stage1_pass_rate": 0.9727891156462585,
+      "stage2_positive_rate": 0.9863945578231292
+    }
+  ],
+  "interpretation": "Cascade improves recall and F1 but lowers specificity and accuracy. Continue protocol-matched legacy models; do not claim final superiority before remaining models and 3-seed confirmation."
+}

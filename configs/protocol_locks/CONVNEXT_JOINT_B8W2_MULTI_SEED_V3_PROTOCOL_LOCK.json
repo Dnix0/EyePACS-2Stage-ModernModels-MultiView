@@ -1,0 +1,32 @@
+{
+  "protocol_family": "CONVNEXT_JOINT_CUMULATIVE_ORDINAL_B8W2_V3",
+  "seeds": [
+    1234,
+    2025
+  ],
+  "batch_size": 8,
+  "workers": 2,
+  "threshold_policy": "exact unique-score search: max F1, then max Recall, then lower threshold",
+  "threshold_tie_tolerance": 1e-12,
+  "resume": [
+    "model",
+    "optimizer",
+    "epoch",
+    "phase",
+    "history",
+    "best",
+    "early_counter",
+    "python_rng",
+    "numpy_rng",
+    "torch_cpu_rng",
+    "torch_cuda_rng",
+    "loader_generator_state"
+  ],
+  "lr_scheduler": "not_used",
+  "grad_scaler": "not_applicable_bf16",
+  "protected_test_access": false,
+  "outputs": [
+    "run_convnext_joint_cumulative_ordinal_s1234_b8w2_v3.py",
+    "run_convnext_joint_cumulative_ordinal_s2025_b8w2_v3.py"
+  ]
+}

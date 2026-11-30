@@ -1,0 +1,15 @@
+{
+  "protocol": "CONVNEXT_STAGE2_FULL_VALIDATION_REPLAY_V1",
+  "seed": 2025,
+  "checkpoint": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_convnext_stage2_s2025_recovery_full_v1\\best_f1.pth",
+  "checkpoint_epoch": 20,
+  "manifest": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\data\\manifests\\manifest_patient_splits_cached384_exact_png_2stage_v1.csv",
+  "manifest_sha256": "d0371f553a75517033d13d672888fb778602496cba4110894932b2d3b4f40433",
+  "full_validation_n": 7026,
+  "referable_positive_n": 1360,
+  "stage2_eligible_n": 1892,
+  "eligible_probability_replay_max_abs_diff": 0.0,
+  "output_csv": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\CONVNEXT_STAGE2_S2025_FULL_VALIDATION.csv",
+  "decision": "PASS_REPLAY_EXACT",
+  "protected_test_access": false
+}

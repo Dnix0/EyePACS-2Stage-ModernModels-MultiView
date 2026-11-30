@@ -1,0 +1,3 @@
+a8df1ab534ce3e63fda0bf50b461e4814cf63a9d52b4b73f2470d288615c41d1  /mnt/data/trainer_modern5_stable_v2.py
+050a84c358f9659a09ec1a9c8a78351c1cec18bd1be344e527ec2988b36a7d74  /mnt/data/apply_convnext_bf16_stability_v2.py
+44ce6256cf140be0d8326a4ef138eea6fe22c3650d727d428121553de623f6f1  /mnt/data/RUN_APPLY_CONVNEXT_BF16_STABILITY_V2.bat

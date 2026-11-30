@@ -1,0 +1,16 @@
+D:\IDRiD_download\A. Segmentation\A. Segmentation\1. Original Images\a. Training Set
+D:\IDRiD_download\A. Segmentation\A. Segmentation\1. Original Images\b. Testing Set
+D:\IDRiD_download\A. Segmentation\A. Segmentation\2. All Segmentation Groundtruths\a. Training Set\1. Microaneurysms
+D:\IDRiD_download\A. Segmentation\A. Segmentation\2. All Segmentation Groundtruths\a. Training Set\2. Haemorrhages
+D:\IDRiD_download\A. Segmentation\A. Segmentation\2. All Segmentation Groundtruths\a. Training Set\3. Hard Exudates
+D:\IDRiD_download\A. Segmentation\A. Segmentation\2. All Segmentation Groundtruths\a. Training Set\4. Soft Exudates
+D:\IDRiD_download\A. Segmentation\A. Segmentation\2. All Segmentation Groundtruths\a. Training Set\5. Optic Disc
+D:\IDRiD_download\A. Segmentation\A. Segmentation\2. All Segmentation Groundtruths\b. Testing Set\1. Microaneurysms
+D:\IDRiD_download\A. Segmentation\A. Segmentation\2. All Segmentation Groundtruths\b. Testing Set\2. Haemorrhages
+D:\IDRiD_download\A. Segmentation\A. Segmentation\2. All Segmentation Groundtruths\b. Testing Set\3. Hard Exudates
+D:\IDRiD_download\A. Segmentation\A. Segmentation\2. All Segmentation Groundtruths\b. Testing Set\4. Soft Exudates
+D:\IDRiD_download\A. Segmentation\A. Segmentation\2. All Segmentation Groundtruths\b. Testing Set\5. Optic Disc
+D:\IDRiD_download\B. Disease Grading\B. Disease Grading\1. Original Images\a. Training Set
+D:\IDRiD_download\B. Disease Grading\B. Disease Grading\1. Original Images\b. Testing Set
+D:\IDRiD_download\C. Localization\C. Localization\1. Original Images\a. Training Set
+D:\IDRiD_download\C. Localization\C. Localization\1. Original Images\b. Testing Set

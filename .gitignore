@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Large model checkpoints & intermediate caches
+*.pth
+*.pt
+*.ckpt
+*.npz
+outputs_*/
+intermediate/
+*CACHE*/
+
+# Raw medical datasets & per-sample large prediction dumps
+data/raw/
+data/images/
+data/manifests/*.csv
+*ALIGNED_PREDICTIONS.csv
+*LOCKED_PREDICTIONS.csv
+*.zip

@@ -1,0 +1,19 @@
+{
+  "manifest": "C:\\Users\\User\\code\\Diabetic_Retinopathy_Ensemble_PatientDefB\\analysis\\fb06_three_dataset_frozen_zero_shot\\aptos2019_manifest.csv",
+  "manifest_sha256": "5db44775612404180366371e35a364bae1f4456ae5dd8900bd015ac111d285d2",
+  "n": 3662,
+  "positive": 1487,
+  "grade_counts": {
+    "0": 1805,
+    "1": 370,
+    "2": 999,
+    "3": 193,
+    "4": 295
+  },
+  "duplicate_sample_key": 0,
+  "duplicate_image_name": 0,
+  "original_paths_found": 3662,
+  "cached_paths_used": 0,
+  "missing_images": 0,
+  "decision": "PASS"
+}

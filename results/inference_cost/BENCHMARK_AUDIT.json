@@ -1,0 +1,16 @@
+{
+  "decision": "PASS",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "pytorch": "2.10.0+cu128",
+  "timm": "1.0.27",
+  "python": "3.11.15",
+  "warmup": 30,
+  "iters": 100,
+  "notes": [
+    "GPU forward only; excludes decoding, resize, cache I/O and DataLoader.",
+    "SwinV2 MV uses Bx5 shared-backbone forward and equal mean.",
+    "Two-Stage worst-case runs Stage 1 and Stage 2 for every image.",
+    "Real-cascade cost must use dataset-specific Stage 1 pass rate.",
+    "Three-seed online ensemble cost is 3x each stage if all seed checkpoints are executed; the primary table reports one-checkpoint architecture cost."
+  ]
+}

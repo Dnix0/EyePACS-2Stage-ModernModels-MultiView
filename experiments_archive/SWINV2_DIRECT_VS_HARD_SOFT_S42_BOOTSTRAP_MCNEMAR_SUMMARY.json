@@ -1,0 +1,304 @@
+{
+  "protocol": "SWINV2_DIRECT_VS_HARD_SOFT_S42_PATIENT_CLUSTER_BOOTSTRAP_V1",
+  "seed": 42,
+  "n_images": 7026,
+  "n_patients": 3513,
+  "bootstrap_replicates": 5000,
+  "bootstrap_seed": 20261021,
+  "point_estimates": {
+    "image": {
+      "direct": {
+        "f1": 0.7827102803738317,
+        "recall": 0.7389705882352942,
+        "specificity": 0.9641722555594776,
+        "accuracy": 0.9205807002561913,
+        "precision": 0.831953642384106,
+        "fn": 355,
+        "fp": 203
+      },
+      "hard": {
+        "f1": 0.7671938212578153,
+        "recall": 0.7669117647058824,
+        "specificity": 0.9442287327920932,
+        "accuracy": 0.9099060631938514,
+        "precision": 0.7674760853568801,
+        "fn": 317,
+        "fp": 316
+      },
+      "soft": {
+        "f1": 0.775841102553709,
+        "recall": 0.7036764705882353,
+        "specificity": 0.9735262972114367,
+        "accuracy": 0.921292342727014,
+        "precision": 0.8644986449864499,
+        "fn": 403,
+        "fp": 150
+      }
+    },
+    "patient": {
+      "direct": {
+        "f1": 0.77735368956743,
+        "recall": 0.7704918032786885,
+        "specificity": 0.9382352941176471,
+        "accuracy": 0.9003700540848277,
+        "precision": 0.7843388960205392,
+        "fn": 182,
+        "fp": 168
+      },
+      "hard": {
+        "f1": 0.7594029850746269,
+        "recall": 0.8020176544766708,
+        "specificity": 0.9095588235294118,
+        "accuracy": 0.8852832337033875,
+        "precision": 0.7210884353741497,
+        "fn": 157,
+        "fp": 246
+      },
+      "soft": {
+        "f1": 0.7794117647058824,
+        "recall": 0.7351828499369483,
+        "specificity": 0.9558823529411765,
+        "accuracy": 0.9060631938514091,
+        "precision": 0.829302987197724,
+        "fn": 210,
+        "fp": 120
+      }
+    },
+    "mcnemar_image": {
+      "hard": {
+        "correction": 176,
+        "harm": 251,
+        "net": -75,
+        "discordant": 427,
+        "p_exact": 0.0003313566580220872
+      },
+      "soft": {
+        "correction": 171,
+        "harm": 166,
+        "net": 5,
+        "discordant": 337,
+        "p_exact": 0.8275519600013483
+      }
+    },
+    "mcnemar_patient": {
+      "hard": {
+        "correction": 125,
+        "harm": 178,
+        "net": -53,
+        "discordant": 303,
+        "p_exact": 0.00275435114459102
+      },
+      "soft": {
+        "correction": 130,
+        "harm": 110,
+        "net": 20,
+        "discordant": 240,
+        "p_exact": 0.2199512717029663
+      }
+    }
+  },
+  "bootstrap_summary": {
+    "image_hard_delta_f1": {
+      "point": -0.015516459116016401,
+      "mean": -0.015383380760963211,
+      "ci95_low": -0.03042251498757327,
+      "ci95_high": -0.0003342229021274962,
+      "p_two_sided": 0.0436
+    },
+    "image_hard_delta_recall": {
+      "point": 0.027941176470588247,
+      "mean": 0.027952012757757428,
+      "ci95_low": 0.011152209216900447,
+      "ci95_high": 0.04552221207590328,
+      "p_two_sided": 0.0016
+    },
+    "image_hard_delta_specificity": {
+      "point": -0.019943522767384425,
+      "mean": -0.019879521661864515,
+      "ci95_low": -0.02593780328977118,
+      "ci95_high": -0.013720169834843402,
+      "p_two_sided": 0.0
+    },
+    "image_hard_delta_accuracy": {
+      "point": -0.010674637062339953,
+      "mean": -0.010613236549957304,
+      "ci95_low": -0.016652433817250234,
+      "ci95_high": -0.004696840307429559,
+      "p_two_sided": 0.0
+    },
+    "image_hard_delta_precision": {
+      "point": -0.0644775570272259,
+      "mean": -0.06423040940981357,
+      "ci95_low": -0.08583682584192134,
+      "ci95_high": -0.042569448907227074,
+      "p_two_sided": 0.0
+    },
+    "image_hard_delta_fn": {
+      "point": -38.0,
+      "mean": -38.0446,
+      "ci95_low": -62.0,
+      "ci95_high": -15.0,
+      "p_two_sided": 0.0016
+    },
+    "image_hard_delta_fp": {
+      "point": 113.0,
+      "mean": 112.6132,
+      "ci95_low": 78.0,
+      "ci95_high": 147.0,
+      "p_two_sided": 0.0
+    },
+    "image_soft_delta_f1": {
+      "point": -0.006869177820122752,
+      "mean": -0.0067855376638254255,
+      "ci95_low": -0.021436405523943297,
+      "ci95_high": 0.007792081436602781,
+      "p_two_sided": 0.354
+    },
+    "image_soft_delta_recall": {
+      "point": -0.03529411764705881,
+      "mean": -0.035233179042925486,
+      "ci95_low": -0.052955478745947936,
+      "ci95_high": -0.017958871455795652,
+      "p_two_sided": 0.0004
+    },
+    "image_soft_delta_specificity": {
+      "point": 0.009354041651959077,
+      "mean": 0.009387564615065272,
+      "ci95_low": 0.004691921636269073,
+      "ci95_high": 0.014183249245776831,
+      "p_two_sided": 0.0
+    },
+    "image_soft_delta_accuracy": {
+      "point": 0.000711642470822671,
+      "mean": 0.000744264161685169,
+      "ci95_low": -0.00455451181326505,
+      "ci95_high": 0.005977796754910392,
+      "p_two_sided": 0.8036
+    },
+    "image_soft_delta_precision": {
+      "point": 0.03254500260234394,
+      "mean": 0.03269078816867155,
+      "ci95_low": 0.013087428069943507,
+      "ci95_high": 0.05313787388936436,
+      "p_two_sided": 0.0008
+    },
+    "image_soft_delta_fn": {
+      "point": 48.0,
+      "mean": 47.9484,
+      "ci95_low": 25.0,
+      "ci95_high": 72.0,
+      "p_two_sided": 0.0004
+    },
+    "image_soft_delta_fp": {
+      "point": -53.0,
+      "mean": -53.1776,
+      "ci95_low": -80.0,
+      "ci95_high": -26.975000000000364,
+      "p_two_sided": 0.0
+    },
+    "patient_hard_delta_f1": {
+      "point": -0.017950704492803116,
+      "mean": -0.01780374927236855,
+      "ci95_low": -0.03700221533617159,
+      "ci95_high": 0.0016740295336626155,
+      "p_two_sided": 0.076
+    },
+    "patient_hard_delta_recall": {
+      "point": 0.031525851197982346,
+      "mean": 0.03149334887651786,
+      "ci95_low": 0.010511794682791295,
+      "ci95_high": 0.05301250456370935,
+      "p_two_sided": 0.0036
+    },
+    "patient_hard_delta_specificity": {
+      "point": -0.028676470588235303,
+      "mean": -0.028564257136846107,
+      "ci95_low": -0.03958784722779487,
+      "ci95_high": -0.017706197478351057,
+      "p_two_sided": 0.0
+    },
+    "patient_hard_delta_accuracy": {
+      "point": -0.015086820381440269,
+      "mean": -0.01499908909763735,
+      "ci95_low": -0.024765157984628527,
+      "ci95_high": -0.005123825789923098,
+      "p_two_sided": 0.0028
+    },
+    "patient_hard_delta_precision": {
+      "point": -0.0632504606463895,
+      "mean": -0.06295556136769653,
+      "ci95_low": -0.09023402227072859,
+      "ci95_high": -0.03614437786875776,
+      "p_two_sided": 0.0
+    },
+    "patient_hard_delta_fn": {
+      "point": -25.0,
+      "mean": -24.987,
+      "ci95_low": -42.0,
+      "ci95_high": -8.0,
+      "p_two_sided": 0.0036
+    },
+    "patient_hard_delta_fp": {
+      "point": 78.0,
+      "mean": 77.6788,
+      "ci95_low": 48.0,
+      "ci95_high": 108.0,
+      "p_two_sided": 0.0
+    },
+    "patient_soft_delta_f1": {
+      "point": 0.0020580751384523532,
+      "mean": 0.002051347947253285,
+      "ci95_low": -0.01649114089918569,
+      "ci95_high": 0.02109233487218739,
+      "p_two_sided": 0.8392
+    },
+    "patient_soft_delta_recall": {
+      "point": -0.035308953341740223,
+      "mean": -0.03542723690721059,
+      "ci95_low": -0.057716128126953314,
+      "ci95_high": -0.013106159895150626,
+      "p_two_sided": 0.0024
+    },
+    "patient_soft_delta_specificity": {
+      "point": 0.01764705882352946,
+      "mean": 0.017709667337762455,
+      "ci95_low": 0.008720930232558155,
+      "ci95_high": 0.0270170244263509,
+      "p_two_sided": 0.0
+    },
+    "patient_soft_delta_accuracy": {
+      "point": 0.005693139766581368,
+      "mean": 0.005706347850839738,
+      "ci95_low": -0.002846569883290684,
+      "ci95_high": 0.014517506404782221,
+      "p_two_sided": 0.2132
+    },
+    "patient_soft_delta_precision": {
+      "point": 0.044964091177184806,
+      "mean": 0.04510235232524237,
+      "ci95_low": 0.018517060726181082,
+      "ci95_high": 0.07265714539684962,
+      "p_two_sided": 0.0008
+    },
+    "patient_soft_delta_fn": {
+      "point": 28.0,
+      "mean": 28.115,
+      "ci95_low": 10.0,
+      "ci95_high": 46.0,
+      "p_two_sided": 0.0024
+    },
+    "patient_soft_delta_fp": {
+      "point": -48.0,
+      "mean": -48.1614,
+      "ci95_low": -73.0,
+      "ci95_high": -24.0,
+      "p_two_sided": 0.0
+    }
+  },
+  "notes": [
+    "Delta = candidate - Direct",
+    "Patient-clustered bootstrap resamples 3513 patients with replacement",
+    "Hard AUROC omitted because hard score is binary gate output",
+    "AUROC bootstrap omitted in this completion package; soft AUROC point estimate already exists in locked analysis"
+  ]
+}

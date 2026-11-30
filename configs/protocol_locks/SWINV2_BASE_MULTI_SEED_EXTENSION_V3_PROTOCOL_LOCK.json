@@ -1,0 +1,51 @@
+{
+  "protocol": "SWINV2_BASE_MULTI_SEED_EXTENSION_V3",
+  "source_runner": "run_swinv2_base_direct_s42_b16w2_v1.py",
+  "source_sha256": "d9e0873536d9227291096ece8a4631a400d8eb2b077f31652a4932f01814e3d5",
+  "seeds": [
+    42,
+    1234,
+    2025
+  ],
+  "changed_fields": [
+    "inline SEED value",
+    "protocol name",
+    "output directory",
+    "completion message"
+  ],
+  "unchanged_rule": "all training, data, optimizer, augmentation, checkpoint, threshold, and resume logic inherited verbatim",
+  "internal_access": false,
+  "external_access": false,
+  "generated": [
+    {
+      "seed": 1234,
+      "runner": "run_swinv2_base_direct_s1234_b16w2_v1.py",
+      "sha256": "d91ba32fbb2c5a72fe791f16ebf583eaa23daf62e92298c27e743e79f7aef058",
+      "changed_diff_lines": [
+        "-OUT=ROOT/'outputs_swinv2_base_direct_s42_b16w2_v1'; OUT.mkdir(exist_ok=True)",
+        "+OUT=ROOT/'outputs_swinv2_base_direct_s1234_b16w2_v1'; OUT.mkdir(exist_ok=True)",
+        "-SEED=42; BATCH=16; WORKERS=2; INPUT=256; MAX_EPOCHS=50; PATIENCE=10",
+        "+SEED=1234; BATCH=16; WORKERS=2; INPUT=256; MAX_EPOCHS=50; PATIENCE=10",
+        "-PROTOCOL='SWINV2_BASE_DIRECT_S42_B16W2_V1'",
+        "+PROTOCOL='SWINV2_BASE_DIRECT_S1234_B16W2_V1'",
+        "- result={'decision':'PASS','last_epoch':epoch,'best':best,'config':config}; (OUT/'RUN_COMPLETE.json').write_text(json.dumps(result,indent=2)); print(json.dumps(result,indent=2)); print('SwinV2 Base Direct Seed42 completed.')",
+        "+ result={'decision':'PASS','last_epoch':epoch,'best':best,'config':config}; (OUT/'RUN_COMPLETE.json').write_text(json.dumps(result,indent=2)); print(json.dumps(result,indent=2)); print('SwinV2 Base Direct Seed1234 completed.')"
+      ]
+    },
+    {
+      "seed": 2025,
+      "runner": "run_swinv2_base_direct_s2025_b16w2_v1.py",
+      "sha256": "b61f90bd498b0f3b559a130252c7a645498293829933b8f47992e02b2a846c74",
+      "changed_diff_lines": [
+        "-OUT=ROOT/'outputs_swinv2_base_direct_s42_b16w2_v1'; OUT.mkdir(exist_ok=True)",
+        "+OUT=ROOT/'outputs_swinv2_base_direct_s2025_b16w2_v1'; OUT.mkdir(exist_ok=True)",
+        "-SEED=42; BATCH=16; WORKERS=2; INPUT=256; MAX_EPOCHS=50; PATIENCE=10",
+        "+SEED=2025; BATCH=16; WORKERS=2; INPUT=256; MAX_EPOCHS=50; PATIENCE=10",
+        "-PROTOCOL='SWINV2_BASE_DIRECT_S42_B16W2_V1'",
+        "+PROTOCOL='SWINV2_BASE_DIRECT_S2025_B16W2_V1'",
+        "- result={'decision':'PASS','last_epoch':epoch,'best':best,'config':config}; (OUT/'RUN_COMPLETE.json').write_text(json.dumps(result,indent=2)); print(json.dumps(result,indent=2)); print('SwinV2 Base Direct Seed42 completed.')",
+        "+ result={'decision':'PASS','last_epoch':epoch,'best':best,'config':config}; (OUT/'RUN_COMPLETE.json').write_text(json.dumps(result,indent=2)); print(json.dumps(result,indent=2)); print('SwinV2 Base Direct Seed2025 completed.')"
+      ]
+    }
+  ]
+}

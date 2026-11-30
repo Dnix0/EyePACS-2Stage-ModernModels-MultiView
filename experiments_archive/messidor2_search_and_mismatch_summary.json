@@ -1,0 +1,30 @@
+{
+  "root": "D:\\messidor2_download",
+  "image_root": "D:\\messidor2_download\\IMAGES\\IMAGES",
+  "grade_csv": "D:\\messidor2_download\\Messidor-2 DR Grades\\messidor_data.csv",
+  "pair_csv": "D:\\messidor2_download\\messidor-2.csv",
+  "grade_csv_sha256": "bb8bbd82eb4bfddc8a0eb9aa45d84274d814e913534f8027f6a4ff0a310fda72",
+  "pair_csv_sha256": "d52696ff9e289feb9cf08a7f1ccc5e9a8f63bb5d6a305cc55f5b873fa06d22d3",
+  "all_file_count": 1755,
+  "image_count": 1748,
+  "unique_image_names": 1748,
+  "grade_rows": 1748,
+  "unique_grade_image_ids": 1748,
+  "pair_rows": 874,
+  "unique_pair_image_ids": 1748,
+  "images_without_grade": 690,
+  "labels_without_image": 690,
+  "images_without_pair": 0,
+  "pairs_without_image": 0,
+  "candidate_counts_by_extension": {
+    ".7z": 0,
+    ".csv": 2,
+    ".rar": 0,
+    ".tsv": 0,
+    ".txt": 1,
+    ".xls": 0,
+    ".xlsx": 0,
+    ".zip": 0
+  },
+  "label_candidate_count": 2
+}

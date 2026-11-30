@@ -1,0 +1,68 @@
+{
+  "decision": "LOCKED_FOR_PROTECTED_EVALUATION",
+  "scope": "Validation-selected configuration; not final generalization evidence",
+  "configuration": {
+    "name": "Proposed Equal 50:50",
+    "model_1": "MaxViT Single-View Two-Stage 3-seed mean probability",
+    "model_2": "SwinV2 Multi-View Two-Stage 3-seed mean probability",
+    "maxvit_weight": 0.5,
+    "swinv2_mv_weight": 0.5,
+    "stage1_formula": "0.5*p1_maxvit_sv_mean3 + 0.5*p1_swinv2_mv_mean3",
+    "stage2_formula": "0.5*p2_maxvit_sv_mean3 + 0.5*p2_swinv2_mv_mean3",
+    "hard_formula": "I(p1_ensemble >= t1) AND I(p2_ensemble >= t2)",
+    "soft_formula": "p1_ensemble * p2_ensemble",
+    "primary_path": "Hard Cascade (safety-oriented)",
+    "secondary_path": "Soft Product (continuous-score)"
+  },
+  "thresholds": {
+    "stage1": 0.4220639541745186,
+    "stage2": 0.4869550143678982,
+    "soft_product": 0.4382280641240555
+  },
+  "validation_reference": {
+    "hard": {
+      "f1": 0.8182799568189997,
+      "recall": 0.8360294117647059,
+      "specificity": 0.9502294387575008,
+      "grade2_positive_rate": 0.7945075757575758,
+      "patient_recall": 0.8474148802017655,
+      "patient_fn": 121.0,
+      "fp": 282.0,
+      "fn": 223.0
+    },
+    "soft": {
+      "f1": 0.8280834914611006,
+      "recall": 0.8022058823529412,
+      "specificity": 0.967525591246029,
+      "auroc": 0.956690579514545,
+      "grade2_positive_rate": 0.7537878787878788,
+      "patient_recall": 0.8184110970996217,
+      "patient_fn": 144.0,
+      "fp": 184.0,
+      "fn": 269.0,
+      "brier": 0.0500351271900345,
+      "nll": 0.1811669767457571,
+      "ece15": 0.0140474406674948
+    }
+  },
+  "selection_rationale": "Validation improvement signal in Hard Cascade under both prespecified rules; equal 50:50 chosen for parsimony and no material consistent advantage from fixed 60:40.",
+  "prohibited": [
+    "No threshold retuning on Internal test, independent holdout, or external datasets",
+    "No weight grid or post-hoc weight selection",
+    "No switching between equal and 60:40 after protected/external results",
+    "No checkpoint or combination-formula reselection using protected/external labels"
+  ],
+  "next_evaluation_order": [
+    "Internal test",
+    "Independent EyePACS holdout",
+    "MaxViT Messidor-2 Direct audit",
+    "IDRiD",
+    "Messidor-2",
+    "APTOS 2019"
+  ],
+  "source_sha256": {
+    "metrics": "b95d9c1173d80ec3171ce840c09b41796703b7c5cafe57dbf628c5ca3acb1938",
+    "aligned_predictions": "1a2ac3a00d1a0b696bc901df0160c25953ebf76cf06e272eaf4c4310be6e8907",
+    "summary": "d109028bd0667767a9b43f0a2de642299189772967b97da765b496edba22aaf7"
+  }
+}

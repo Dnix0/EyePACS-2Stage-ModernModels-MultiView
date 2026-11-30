@@ -1,0 +1,51 @@
+MESSIDOR-2 SEARCH AND MISMATCH AUDIT
+================================================================================
+ROOT=D:\messidor2_download
+ROOT_EXISTS=True
+IMAGE_ROOT=D:\messidor2_download\IMAGES\IMAGES
+IMAGE_ROOT_EXISTS=True
+GRADE_CSV=D:\messidor2_download\Messidor-2 DR Grades\messidor_data.csv
+GRADE_CSV_EXISTS=True
+PAIR_CSV=D:\messidor2_download\messidor-2.csv
+PAIR_CSV_EXISTS=True
+
+ALL_FILE_COUNT=1755
+IMAGE_COUNT=1748
+UNIQUE_IMAGE_NAMES=1748
+GRADE_ROWS=1748
+UNIQUE_GRADE_IMAGE_IDS=1748
+PAIR_ROWS=874
+UNIQUE_PAIR_IMAGE_IDS=1748
+
+PNG_WITHOUT_GRADE=690
+LABELS_WITHOUT_IMAGE=690
+IMAGES_WITHOUT_PAIR=0
+PAIRS_WITHOUT_IMAGE=0
+
+CANDIDATE_COUNTS_BY_EXTENSION
+.7z=0
+.csv=2
+.rar=0
+.tsv=0
+.txt=1
+.xls=0
+.xlsx=0
+.zip=0
+
+LABEL_CANDIDATE_COUNT=2
+
+GRADE_VALUE_COUNTS
+adjudicated_dr_grade
+0.0    1017
+1.0     270
+2.0     347
+3.0      75
+4.0      35
+NaN       4
+
+GRADABLE_VALUE_COUNTS
+adjudicated_gradable
+0       4
+1    1744
+
+AUDIT_COMPLETED

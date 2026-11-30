@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-04",
+  "candidate": "VisionLSTM2 Tiny",
+  "short_name": "ViL2-Tiny",
+  "role": "conditional fifth Modern-5 architecture; VMamba remains reserve",
+  "paper_venue": "ICLR 2025",
+  "official_repository": "https://github.com/NX-AI/vision-lstm",
+  "repository_ref": "381ba95",
+  "official_hub_entry": "vil2-tiny",
+  "official_pretrained_url": "https://ml.jku.at/research/vision_lstm/download/vil2_tiny16_e800_in1k.th",
+  "source_pretraining": "ImageNet-1K, 224x224, patch16",
+  "target_input": [3, 384, 384],
+  "target_output": [1],
+  "variant": {
+    "dim": 192,
+    "depth": 12,
+    "patch_size": 16,
+    "drop_path_rate": 0.05
+  },
+  "batch_test_order": [4, 2, 1],
+  "amp": true,
+  "adaptation_rule": "Load official 224 pretrained ViL2-Tiny, exclude the 1000-class head, interpolate only positional embeddings from 14x14 to 24x24 if required, and load all other matching tensors without tuning.",
+  "decision_rule": {
+    "pass": "Official weights load with only predefined head exclusion and positional interpolation; 384 AMP backward succeeds; checkpoint roundtrip predictions match.",
+    "fail": "Any non-head/non-positional shape mismatch remains, official weight download fails after one retry, batch 1 fails, or save-load output is inconsistent.",
+    "after_fail": "Do not search another candidate; return to VMamba WSL2/Linux audit."
+  }
+}

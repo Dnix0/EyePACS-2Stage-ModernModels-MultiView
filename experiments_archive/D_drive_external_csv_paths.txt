@@ -1,0 +1,12 @@
+D:\자료\역설계(부비동)\manifest_external.csv
+D:\자료\역설계(부비동)\external_dataset_audit\manifest_external_primary_rebased.csv
+D:\자료\역설계(부비동)\reverse\reverse\code\manifest_external.csv
+D:\코드 백업\EffB0+DenseNet121+MobileNetV2\외부평가 csv\external_predictions_temperature_scaled.csv
+D:\코드 백업\EffB0+DenseNet121+MobileNetV2\외부평가 csv\external_predictions_tta.csv
+D:\코드 백업\EffB0+DenseNet121+MobileNetV2\외부평가 csv\external_predictions_tta_BestValAcc.csv
+D:\코드 백업\EffB0+DenseNet121+MobileNetV2\외부평가 csv\external_predictions_tta_BestValF1.csv
+D:\코드 백업\EffB0+DenseNet121+MobileNetV2\외부평가 csv\external_rerabel_threshold_sweep_exp2_img384.csv
+D:\코드 백업\EffB0+DenseNet121+MobileNetV2\외부평가 csv\external_rerabel_threshold_sweep_exp2_img384_low_threshold.csv
+D:\코드 백업\EffB0+DenseNet121+MobileNetV2\외부평가 csv\external_rerabel_threshold_sweep_exp2_img384_platt.csv
+D:\코드 백업\EffB0+DenseNet121+MobileNetV2\외부평가 csv\external_threshold_sweep_temperature_scaled.csv
+D:\코드 백업\EffB0+DenseNet121+MobileNetV2\외부평가 csv\external_threshold_sweep_tta.csv

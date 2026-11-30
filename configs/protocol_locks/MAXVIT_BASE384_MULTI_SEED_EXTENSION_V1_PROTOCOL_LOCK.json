@@ -1,0 +1,39 @@
+{
+  "protocol": "MAXVIT_BASE384_DIRECT_MULTI_SEED_EXTENSION_V1",
+  "source_runner": "run_maxvit_base384_direct_s42_b8w4_v1.py",
+  "source_runner_sha256": "ff773c1728265a858f17053eda49bb0d86de676c2d09e71970e867dddd6ce30f",
+  "source_seed_completed": 42,
+  "additional_seeds": [
+    1234,
+    2025
+  ],
+  "model": "maxvit_base_tf_384.in21k_ft_in1k",
+  "input_size": 384,
+  "batch_size": 8,
+  "workers": 4,
+  "max_epochs": 50,
+  "warmup_epochs": 5,
+  "patience": 10,
+  "selection": "best Validation F1 within each seed",
+  "protected_internal_access": false,
+  "protected_external_access": false,
+  "created": [
+    {
+      "seed": 1234,
+      "runner": "run_maxvit_base384_direct_s1234_b8w4_v1.py",
+      "sha256": "75d33cacd3ace448ec06d1424279afe3088e29fb9f6fc36bf5e209c97114d368"
+    },
+    {
+      "seed": 2025,
+      "runner": "run_maxvit_base384_direct_s2025_b8w4_v1.py",
+      "sha256": "f772a8e1fc4608e424a247bc2acff24c9dd84271a3e9024a44ece46e517a19cc"
+    }
+  ],
+  "next_after_training": [
+    "align three Validation prediction files",
+    "compute arithmetic mean probability across seeds 42, 1234, 2025",
+    "select one exact-F1 threshold on the three-seed mean Validation probability",
+    "lock checkpoints, mean-probability rule, and threshold",
+    "run one locked Internal inference for the completed three-seed system"
+  ]
+}

@@ -1,0 +1,25 @@
+PATH= D:\aptos2019-blindness-detection-processed\manifest.csv
+SHAPE= (3662, 4)
+COLUMNS= ['image_id', 'image_path', 'label', 'source']
+
+HEAD
+       image_id                                                              image_path  label     source
+0  000c1434d8d7  D:\aptos2019-blindness-detection-processed\images_224\000c1434d8d7.png      2  aptos2019
+1  001639a390f0  D:\aptos2019-blindness-detection-processed\images_224\001639a390f0.png      4  aptos2019
+2  0024cdab0c1e  D:\aptos2019-blindness-detection-processed\images_224\0024cdab0c1e.png      1  aptos2019
+3  002c21358ce6  D:\aptos2019-blindness-detection-processed\images_224\002c21358ce6.png      0  aptos2019
+4  005b95c28852  D:\aptos2019-blindness-detection-processed\images_224\005b95c28852.png      0  aptos2019
+
+NULLS
+image_id      0
+image_path    0
+label         0
+source        0
+dtype: int64
+
+UNIQUE COUNTS
+image_id      3662
+image_path    3662
+label            5
+source           1
+dtype: int64

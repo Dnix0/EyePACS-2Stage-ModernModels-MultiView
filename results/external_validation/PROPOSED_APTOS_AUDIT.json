@@ -1,0 +1,137 @@
+{
+  "decision": "PASS",
+  "dataset": "APTOS 2019",
+  "subset": "locked_external",
+  "n": 3662,
+  "patients": null,
+  "positive": 1487,
+  "patient_level": false,
+  "weights": {
+    "maxvit_sv": 0.5,
+    "swinv2_mv": 0.5
+  },
+  "thresholds": {
+    "stage1": 0.4220639541745186,
+    "stage2": 0.4869550143678982,
+    "soft": 0.4382280641240555
+  },
+  "batch_workers": {
+    "maxvit_sv": [
+      8,
+      4
+    ],
+    "swinv2_mv": [
+      4,
+      4
+    ]
+  },
+  "manifest_sha256": "eef61f3da3cd0a915a8d9c782decca4d78a1985f232657f6014362d64831642e",
+  "maxvit_predictions_sha256": "d5798297e1b4a562697a8045bf06aa3abbd2994f4ce680d717fd2911c0fe96d3",
+  "lock_sha256": "f21acc69b98a857029ec89118b8a42e7b6bad9a3a6a254e8bfdc990051132620",
+  "cache_root": "D:\\EyePACS_CACHE\\external\\aptos_mv_native_clahe_cache_v1",
+  "checkpoints": {
+    "swinv2_mv_stage1_42": {
+      "path": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_swinv2_mv_equalmean_twostage_s42_v1_stage1_b4w4a4_batched\\best_f1.pth",
+      "sha256": "685a0621b2ee0b3dfd07a40ab77189bb8e451565d0185a5fac779033ebb7792a"
+    },
+    "swinv2_mv_stage1_1234": {
+      "path": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_swinv2_mv_equalmean_twostage_s1234_v1_stage1_b4w4a4_batched\\best_f1.pth",
+      "sha256": "36577d4834afba3f29c052a8eb28eb13438c353c8f9a67bbc09d820066b163b0"
+    },
+    "swinv2_mv_stage1_2025": {
+      "path": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_swinv2_mv_equalmean_twostage_s2025_v1_stage1_b4w4a4_batched\\best_f1.pth",
+      "sha256": "a7f97256e925e73263a44d2b3955c763d5dd84cf331e80d37c004f1f740379f7"
+    },
+    "swinv2_mv_stage2_42": {
+      "path": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_swinv2_mv_equalmean_twostage_s42_v1_stage2_b4w4a4_batched\\best_f1.pth",
+      "sha256": "99709a3f56ea815900d11d73ee59fa3a937abf8a91123e81e4a13992b69ab91c"
+    },
+    "swinv2_mv_stage2_1234": {
+      "path": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_swinv2_mv_equalmean_twostage_s1234_v1_stage2_b4w4a4_batched\\best_f1.pth",
+      "sha256": "912b08fe85c47bf18530204bb04c66ca4cc9e9edb8c073c404a47480c823a126"
+    },
+    "swinv2_mv_stage2_2025": {
+      "path": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_swinv2_mv_equalmean_twostage_s2025_v1_stage2_b4w4a4_batched\\best_f1.pth",
+      "sha256": "2363bacb45062f111abbd42f8274aedaaaf887d3c4daee0238ae53da81cdc15f"
+    }
+  },
+  "prediction_cache": {
+    "stage1_42": "computed",
+    "stage1_1234": "computed",
+    "stage1_2025": "computed",
+    "stage2_42": "computed",
+    "stage2_1234": "computed",
+    "stage2_2025": "computed"
+  },
+  "metrics": {
+    "hard": {
+      "threshold": 0.5,
+      "n": 3662,
+      "accuracy": 0.8986892408519934,
+      "precision": 0.8009708737864077,
+      "recall": 0.9986550100874243,
+      "specificity": 0.8303448275862069,
+      "f1": 0.8889554025740796,
+      "tn": 1806,
+      "fp": 369,
+      "fn": 2,
+      "tp": 1485,
+      "auroc": null,
+      "auprc": null,
+      "brier": null,
+      "nll": null,
+      "ece15": null,
+      "grade0_n": 1805,
+      "grade0_positive_rate": 0.00886426592797784,
+      "grade1_n": 370,
+      "grade1_positive_rate": 0.9540540540540541,
+      "grade2_n": 999,
+      "grade2_positive_rate": 0.998998998998999,
+      "grade3_n": 193,
+      "grade3_positive_rate": 1.0,
+      "grade4_n": 295,
+      "grade4_positive_rate": 0.9966101694915255,
+      "patient_n": null,
+      "patient_recall": null,
+      "patient_specificity": null,
+      "patient_f1": null,
+      "patient_fn": null,
+      "patient_fp": null
+    },
+    "soft": {
+      "threshold": 0.4382280641240555,
+      "n": 3662,
+      "accuracy": 0.9049699617695248,
+      "precision": 0.8127402526084568,
+      "recall": 0.9952925353059852,
+      "specificity": 0.8432183908045977,
+      "f1": 0.8948004836759371,
+      "tn": 1834,
+      "fp": 341,
+      "fn": 7,
+      "tp": 1480,
+      "auroc": 0.9544186010558945,
+      "auprc": 0.9050916867789184,
+      "brier": 0.0734744201749287,
+      "nll": 0.24838176091715208,
+      "ece15": 0.04456355806674715,
+      "grade0_n": 1805,
+      "grade0_positive_rate": 0.0033240997229916896,
+      "grade1_n": 370,
+      "grade1_positive_rate": 0.9054054054054054,
+      "grade2_n": 999,
+      "grade2_positive_rate": 0.993993993993994,
+      "grade3_n": 193,
+      "grade3_positive_rate": 1.0,
+      "grade4_n": 295,
+      "grade4_positive_rate": 0.9966101694915255,
+      "patient_n": null,
+      "patient_recall": null,
+      "patient_specificity": null,
+      "patient_f1": null,
+      "patient_fn": null,
+      "patient_fp": null
+    }
+  },
+  "external_label_selection": false
+}

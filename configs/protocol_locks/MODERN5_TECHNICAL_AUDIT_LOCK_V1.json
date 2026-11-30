@@ -1,0 +1,48 @@
+{
+  "date": "2026-10-04",
+  "purpose": "Pre-performance technical audit before Modern-5 EyePACS training",
+  "input_size": 384,
+  "seed": 42,
+  "amp": true,
+  "batch_test_order": [4, 2, 1],
+  "variant_change_rule": "Variant changes are allowed only after technical audit failure and before performance results are inspected.",
+  "models": [
+    {
+      "family": "modern_cnn",
+      "display_name": "ConvNeXt V2-Base",
+      "backend": "timm",
+      "preferred_ids": ["convnextv2_base.fcmae_ft_in22k_in1k_384", "convnextv2_base.fcmae_ft_in22k_in1k"]
+    },
+    {
+      "family": "global_vit",
+      "display_name": "DeiT III-Base/16 384",
+      "backend": "timm",
+      "preferred_ids": ["deit3_base_patch16_384.fb_in22k_ft_in1k", "deit3_base_patch16_384.fb_in1k", "deit3_base_patch16_384"]
+    },
+    {
+      "family": "window_transformer",
+      "display_name": "Swin Transformer V2-Base 384",
+      "backend": "timm",
+      "preferred_ids": ["swinv2_base_window12to24_192to384.ms_in22k_ft_in1k", "swinv2_base_window12_192.ms_in22k_ft_in1k", "swinv2_base_window12_192.ms_in1k"]
+    },
+    {
+      "family": "cnn_attention_hybrid",
+      "display_name": "MaxViT-Tiny 384",
+      "backend": "timm",
+      "preferred_ids": ["maxvit_tiny_tf_384.in1k", "maxvit_tiny_tf_384", "maxvit_tiny_tf_224.in1k"]
+    },
+    {
+      "family": "visual_state_space",
+      "display_name": "VMamba-Tiny",
+      "backend": "external_official",
+      "preferred_ids": ["vmamba_tiny"],
+      "official_repo": "https://github.com/MzeroMiko/VMamba",
+      "status": "SEPARATE_AUDIT_REQUIRED"
+    }
+  ],
+  "retfound": {
+    "role": "retinal_foundation_performance_comparator_only",
+    "ensemble_eligible": false,
+    "status": "PENDING_PROFESSOR_CONFIRMATION"
+  }
+}

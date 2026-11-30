@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-04",
+  "model": "VMamba-Tiny",
+  "role": "fifth trainable Modern-5 architecture",
+  "official_repository": "https://github.com/MzeroMiko/VMamba.git",
+  "pinned_commit_short": "2ed52ea",
+  "input_size": 384,
+  "batch_test_order": [4, 2, 1],
+  "amp": true,
+  "current_primary_environment": {
+    "os": "Windows native",
+    "torch": "2.10.0+cu128",
+    "cuda_runtime": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti"
+  },
+  "audit_policy": {
+    "do_not_modify_fundus_gpu": true,
+    "do_not_install_unverified_wheels": true,
+    "native_windows_first_step": "diagnostic only",
+    "linux_wsl_step": "allowed only if native official import is unavailable",
+    "replacement_allowed_only_after": [
+      "official-repository native audit failure",
+      "official-repository WSL2/Linux audit failure or infeasibility",
+      "failure documented before performance inspection"
+    ]
+  },
+  "pass_requirements": [
+    "official repository commit recorded",
+    "official pretrained checkpoint identified",
+    "384x384 forward pass",
+    "AMP backward and optimizer step",
+    "batch 4, 2, or 1 succeeds",
+    "binary head output shape [B,1]",
+    "checkpoint save-load roundtrip",
+    "license recorded"
+  ]
+}

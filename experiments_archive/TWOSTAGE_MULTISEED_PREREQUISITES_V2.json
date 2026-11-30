@@ -1,0 +1,61 @@
+{
+  "protocol": "TWOSTAGE_MULTISEED_PREREQUISITES_V2",
+  "decision": "PASS_TO_RUN",
+  "blockers": [],
+  "jobs": [
+    {
+      "model": "maxvit",
+      "seed": 1234,
+      "stage": 1,
+      "output": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_maxvit_stage1_s1234_oneclick_v2_1"
+    },
+    {
+      "model": "maxvit",
+      "seed": 1234,
+      "stage": 2,
+      "output": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_maxvit_stage2_s1234_oneclick_v2_1"
+    },
+    {
+      "model": "maxvit",
+      "seed": 2025,
+      "stage": 1,
+      "output": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_maxvit_stage1_s2025_oneclick_v2_1"
+    },
+    {
+      "model": "maxvit",
+      "seed": 2025,
+      "stage": 2,
+      "output": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_maxvit_stage2_s2025_oneclick_v2_1"
+    },
+    {
+      "model": "swinv2",
+      "seed": 1234,
+      "stage": 1,
+      "output": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_swinv2_stage1_s1234_oneclick_v2_1"
+    },
+    {
+      "model": "swinv2",
+      "seed": 1234,
+      "stage": 2,
+      "output": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_swinv2_stage2_s1234_oneclick_v2_1"
+    },
+    {
+      "model": "swinv2",
+      "seed": 2025,
+      "stage": 1,
+      "output": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_swinv2_stage1_s2025_oneclick_v2_1"
+    },
+    {
+      "model": "swinv2",
+      "seed": 2025,
+      "stage": 2,
+      "output": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_swinv2_stage2_s2025_oneclick_v2_1"
+    }
+  ],
+  "manifest": {
+    "path": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\data\\manifests\\manifest_patient_splits_cached384_exact_png_2stage_v1.csv",
+    "sha256": "d0371f553a75517033d13d672888fb778602496cba4110894932b2d3b4f40433",
+    "n": 35126,
+    "missing": []
+  }
+}

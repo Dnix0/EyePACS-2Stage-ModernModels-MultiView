@@ -1,0 +1,22 @@
+{
+  "protocol": "CONVNEXT_JOINT_CUMULATIVE_ORDINAL_S42_V1",
+  "purpose": "Single shared-backbone Seed42 gate after independent hard cascade and soft product failed",
+  "model": "convnextv2_base",
+  "heads": [
+    "P(Grade>=1)",
+    "P(Grade>=2)"
+  ],
+  "monotonic_parameterization": "logit_ge2 = logit_ge1 - softplus(gap)",
+  "selection_rule": "best Validation F1 for Grade>=2 endpoint",
+  "seeds": [
+    42
+  ],
+  "protected_test_access": false,
+  "expansion_policy": "Do not run seeds 1234/2025 unless Seed42 beats or is clinically near Direct with Grade2/patient-safety advantage",
+  "forbidden": [
+    "t1xt2 grid search",
+    "alternative soft formulas",
+    "post-hoc loss-weight search",
+    "test access"
+  ]
+}

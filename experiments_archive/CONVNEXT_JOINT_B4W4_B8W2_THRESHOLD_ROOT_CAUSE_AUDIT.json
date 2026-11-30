@@ -1,0 +1,106 @@
+{
+  "B4W4": {
+    "n": 7026,
+    "positives": 1360,
+    "exact_threshold": 0.5996137261390686,
+    "official_threshold": 0.5996137261390686,
+    "max_f1": 0.7998445394481146,
+    "auroc": 0.9265599369822055,
+    "raw_nll": 0.36219784578541536,
+    "raw_brier": 0.06717697742762711,
+    "raw_ece15": 0.060660696509751505,
+    "temperature": 2.428881718893882,
+    "calibrated_nll": 0.22249086945200328,
+    "calibrated_brier": 0.060876506564930134,
+    "calibrated_ece15": 0.020705637219830587,
+    "calibrated_f1_threshold": 0.5414725860207342,
+    "calibrated_max_f1": 0.7998445394481146,
+    "p_le_001": 0.7321377739823512,
+    "p_ge_099": 0.1354967264446342,
+    "p_eq_1_approx": 0.0,
+    "score_mean": 0.1791074965318515,
+    "score_std": 0.3675843468091902,
+    "plateau": {
+      "0.001": {
+        "low": 0.4261135756969452,
+        "high": 0.631521999835968,
+        "width": 0.20540842413902283,
+        "n_unique": 22
+      },
+      "0.0025": {
+        "low": 0.382984310388565,
+        "high": 0.6731336116790771,
+        "width": 0.29014930129051214,
+        "n_unique": 69
+      },
+      "0.005": {
+        "low": 0.2411283701658249,
+        "high": 0.7816944122314453,
+        "width": 0.5405660420656204,
+        "n_unique": 145
+      },
+      "0.01": {
+        "low": 0.1904620230197906,
+        "high": 0.8969475626945496,
+        "width": 0.7064855396747589,
+        "n_unique": 245
+      }
+    },
+    "calibrated_probabilities_change_ranking": false
+  },
+  "B8W2": {
+    "n": 7026,
+    "positives": 1360,
+    "exact_threshold": 0.2979861497879028,
+    "official_threshold": 0.29798614978790283,
+    "max_f1": 0.7972972972972967,
+    "auroc": 0.9273713429953696,
+    "raw_nll": 0.25638676158791046,
+    "raw_brier": 0.06339478870371841,
+    "raw_ece15": 0.047455795117283255,
+    "temperature": 1.5556784532998462,
+    "calibrated_nll": 0.22115460935290954,
+    "calibrated_brier": 0.060228716587675334,
+    "calibrated_ece15": 0.021401678937561737,
+    "calibrated_f1_threshold": 0.36567309227655254,
+    "calibrated_max_f1": 0.7972972972972967,
+    "p_le_001": 0.46826074580130944,
+    "p_ge_099": 0.10432678622260176,
+    "p_eq_1_approx": 0.0,
+    "score_mean": 0.18278224327071577,
+    "score_std": 0.35333044465485225,
+    "plateau": {
+      "0.001": {
+        "low": 0.2870962023735046,
+        "high": 0.3407480716705322,
+        "width": 0.05365186929702764,
+        "n_unique": 21
+      },
+      "0.0025": {
+        "low": 0.271476149559021,
+        "high": 0.3771967589855194,
+        "width": 0.10572060942649841,
+        "n_unique": 56
+      },
+      "0.005": {
+        "low": 0.231618732213974,
+        "high": 0.7036272883415222,
+        "width": 0.4720085561275482,
+        "n_unique": 126
+      },
+      "0.01": {
+        "low": 0.1761712878942489,
+        "high": 0.8405269980430603,
+        "width": 0.6643557101488113,
+        "n_unique": 319
+      }
+    },
+    "calibrated_probabilities_change_ranking": false
+  },
+  "comparison": {
+    "threshold_ratio_b8_to_b4": 0.49696352301113067,
+    "auroc_delta": 0.0008114060131640954,
+    "temperature_delta": -0.8732032655940356,
+    "conclusion": "B8W2 low threshold is mainly score-scale/operating-point shift rather than ranking collapse; calibration improves but threshold bootstrap remains broad."
+  }
+}

@@ -1,0 +1,63 @@
+IDRiD DISEASE GRADING V2 SPLIT-AWARE AUDIT
+==========================================================================================
+SPLIT=train
+LABEL=D:\IDRiD_download\B. Disease Grading\B. Disease Grading\2. Groundtruths\a. IDRiD_Disease Grading_Training Labels.csv
+LABEL_SHA256=789fb5a5aca296f6e01db9eb930cc41a063c681c284dbf3675628afc2a2d4ffe
+IMAGE_ROOT=D:\IDRiD_download\B. Disease Grading\B. Disease Grading\1. Original Images\a. Training Set
+LABEL_ROWS=413
+IMAGE_FILES=413
+LABEL_DUPLICATE_STEMS=0
+LABEL_NOT_IN_IMAGES=0
+IMAGES_NOT_IN_LABEL=0
+GRADE_COUNTS
+Retinopathy grade
+0    134
+1     20
+2    136
+3     74
+4     49
+
+SPLIT=test
+LABEL=D:\IDRiD_download\B. Disease Grading\B. Disease Grading\2. Groundtruths\b. IDRiD_Disease Grading_Testing Labels.csv
+LABEL_SHA256=ced1cb8f66e126e98edde38a9b10843e6e8c3a76795b17dd57ca5abbff8ff602
+IMAGE_ROOT=D:\IDRiD_download\B. Disease Grading\B. Disease Grading\1. Original Images\b. Testing Set
+LABEL_ROWS=103
+IMAGE_FILES=103
+LABEL_DUPLICATE_STEMS=0
+LABEL_NOT_IN_IMAGES=0
+IMAGES_NOT_IN_LABEL=0
+GRADE_COUNTS
+Retinopathy grade
+0    34
+1     5
+2    32
+3    19
+4    13
+
+COMBINED_ROWS=516
+UNIQUE_SPLIT_KEYS=516
+DUPLICATE_SPLIT_KEYS=0
+MISSING_IMAGE_PATHS=0
+SPLIT_COUNTS
+official_split
+train    413
+test     103
+COMBINED_GRADE_COUNTS
+dr_grade
+0    168
+1     25
+2    168
+3     93
+4     62
+DIRECT_COUNTS
+direct_target_geq2
+0    193
+1    323
+
+DECISION=PASS
+PRIMARY_TEST_N=103
+PRIMARY_TEST_POS=64
+PRIMARY_TEST_NEG=39
+SUPPLEMENTARY_FULL_N=516
+SUPPLEMENTARY_FULL_POS=323
+SUPPLEMENTARY_FULL_NEG=193

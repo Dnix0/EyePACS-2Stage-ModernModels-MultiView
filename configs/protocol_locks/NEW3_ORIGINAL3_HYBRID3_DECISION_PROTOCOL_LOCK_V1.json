@@ -1,0 +1,40 @@
+{
+  "protocol": "NEW3_ORIGINAL3_HYBRID3_DECISION_PROTOCOL_LOCK_V1",
+  "primary_new3": [
+    "MaxViT Base 384 3-seed mean probability",
+    "ConvNeXt V2-Base Joint Ordinal locked seed aggregation",
+    "SwinV2-Base locked lineage"
+  ],
+  "primary_weights": "equal probability",
+  "original3": "official BALANCED_ORIGINAL3_FINAL_LOCK lineage",
+  "comparison_split": "locked Internal",
+  "internal_threshold_retuning": false,
+  "internal_model_retraining": false,
+  "unrestricted_subset_search": false,
+  "weight_grid_search": false,
+  "new3_pass_gate": {
+    "performance": "F1 or AUROC improves versus Original-3",
+    "safety": "Grade 2 Recall, patient Recall, and unilateral-positive Recall show no material degradation",
+    "calibration": "Brier/NLL/ECE reviewed",
+    "statistics": "paired patient-clustered analysis required"
+  },
+  "fallback_if_new3_underperforms": {
+    "legacy_member_count": 1,
+    "legacy_pool": ["DenseNet121", "EfficientNet-B3", "ResNet50"],
+    "legacy_selection": "locked Internal single-model performance plus correction/harm and double-fault against the fixed modern pair",
+    "hybrid3_A": ["MaxViT", "ConvNeXt Joint Ordinal", "selected legacy member"],
+    "hybrid3_B_conditional": ["MaxViT", "SwinV2", "selected legacy member"],
+    "hybrid3_B_condition": "only if Hybrid-3A is structurally or empirically redundant or fails the safety gate",
+    "weights": "equal probability"
+  },
+  "final_structure_audit": [
+    "backbone family difference",
+    "learning objective difference",
+    "receptive-field or attention mechanism difference",
+    "prediction correlation",
+    "Grade 2 correction/harm",
+    "unilateral-positive correction/harm",
+    "double-fault"
+  ],
+  "multi_view_gate": "Proceed only after Original-3, New-3, and any triggered Hybrid-3 are compared and the final ensemble passes structural and error-diversity audits."
+}

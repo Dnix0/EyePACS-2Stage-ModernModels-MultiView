@@ -1,0 +1,79 @@
+{
+  "decision": "ANALYSIS_COMPLETE_NO_WEIGHT_GRID",
+  "scope": "Validation only",
+  "rules": {
+    "equal_50_50": [
+      0.5,
+      0.5
+    ],
+    "fixed_maxvit60_partner40": [
+      0.6,
+      0.4
+    ]
+  },
+  "alignment": "PASS",
+  "input_sha256": {
+    "maxvit": "26460c57b40e96215a9e444e707b0aa859fc248ee18c0462e40ce632b13d93c2",
+    "swinv2_sv": "c28b3f0df8416a7ae27f7e31716c59f9db557fc8b1a987338ed0d779b5998586",
+    "swinv2_mv": "a14c30c46cacc752b1a2fbaae20b54b87fcd9f1b3659fae08d087582489d1c6d"
+  },
+  "paired_proposed_vs_new2": {
+    "equal_50_50__Hard": {
+      "image_correction": 148,
+      "image_harm": 93,
+      "image_net": 55,
+      "mcnemar_exact_p": 0.00047934105325716137,
+      "patient_correction": 100,
+      "patient_harm": 62,
+      "patient_net": 38,
+      "patient_cluster_bootstrap_f1_diff_mean": 0.01981770622009966,
+      "patient_cluster_bootstrap_f1_diff_ci95": [
+        0.006949306171794911,
+        0.03261492600913706
+      ]
+    },
+    "equal_50_50__Soft": {
+      "image_correction": 93,
+      "image_harm": 81,
+      "image_net": 12,
+      "mcnemar_exact_p": 0.4044033069094141,
+      "patient_correction": 59,
+      "patient_harm": 59,
+      "patient_net": 0,
+      "patient_cluster_bootstrap_f1_diff_mean": 0.00666532047614636,
+      "patient_cluster_bootstrap_f1_diff_ci95": [
+        -0.00608187358165082,
+        0.019851833408987433
+      ]
+    },
+    "fixed_maxvit60_partner40__Hard": {
+      "image_correction": 126,
+      "image_harm": 70,
+      "image_net": 56,
+      "mcnemar_exact_p": 7.705060948905371e-05,
+      "patient_correction": 91,
+      "patient_harm": 48,
+      "patient_net": 43,
+      "patient_cluster_bootstrap_f1_diff_mean": 0.020245581078009063,
+      "patient_cluster_bootstrap_f1_diff_ci95": [
+        0.008585714869225903,
+        0.032306305658213
+      ]
+    },
+    "fixed_maxvit60_partner40__Soft": {
+      "image_correction": 70,
+      "image_harm": 68,
+      "image_net": 2,
+      "mcnemar_exact_p": 0.9322024875049745,
+      "patient_correction": 44,
+      "patient_harm": 50,
+      "patient_net": -6,
+      "patient_cluster_bootstrap_f1_diff_mean": 0.003076957811381998,
+      "patient_cluster_bootstrap_f1_diff_ci95": [
+        -0.008428065923268793,
+        0.01434051338333036
+      ]
+    }
+  },
+  "warning": "Equal 50:50 and one fixed MaxViT-favoring 60:40 rule only. Do not choose a new weight after protected or external evaluation."
+}

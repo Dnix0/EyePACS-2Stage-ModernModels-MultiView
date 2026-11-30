@@ -1,0 +1,2 @@
+92722dedb848fdced4fdcc8d713025a8c259c75b48613961d375d06c1c038257  /mnt/data/build_convnext_joint_b8w2_from_b4w4_v2.py
+0998157652ff79a9cb77c67e9bbaa8ddecd5d01a585d4df1ab029c54c9f28981  /mnt/data/RUN_BUILD_AND_TRAIN_CONVNEXT_JOINT_B8W2_V2.bat

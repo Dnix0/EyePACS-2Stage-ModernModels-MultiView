@@ -1,0 +1,30 @@
+{
+  "alignment": {
+    "direct_rows": 7026,
+    "stage1_rows": 7026,
+    "stage2_rows": 1892,
+    "direct_stage1_exact": true,
+    "stage2_grade0_rows": 0
+  },
+  "critical_limitation": "Real Cascade full 7026-image specificity/F1 cannot be computed because Stage2 predictions were exported only for grade>=1 ground-truth eligible rows; 379 Grade0 images passed Stage1 but have no Stage2 prediction. Stage2 inference must be run on all validation images without using labels for gating.",
+  "referable_safety_partial": {
+    "referable_images": 1360,
+    "stage1_blocking_fn": 236,
+    "stage2_fn_after_pass": 49,
+    "total_cascade_fn": 285,
+    "cascade_recall": 0.7904411764705882,
+    "direct_fn": 354,
+    "direct_recall": 0.7397058823529412,
+    "fn_corrections": 114,
+    "fn_harms": 45,
+    "mcnemar_positive_only_p": 4.3036417356539705e-08
+  },
+  "patient_positive_recall": {
+    "positive_patients": 793,
+    "direct": 0.7629255989911727,
+    "cascade": 0.8108448928121059,
+    "unilateral_positive_patients": 226,
+    "direct_unilateral": 0.4469026548672566,
+    "cascade_unilateral": 0.5088495575221239
+  }
+}

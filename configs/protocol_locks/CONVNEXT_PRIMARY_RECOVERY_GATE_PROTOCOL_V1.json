@@ -1,0 +1,16 @@
+{
+  "protocol": "CONVNEXT_PRIMARY_RECOVERY_GATE_V1",
+  "task": "direct",
+  "seed": 42,
+  "model": "convnextv2_base",
+  "stage_1": {"scope": "head_only", "epochs": 1, "head_lr": 0.00005},
+  "stage_2": {"scope": "full_finetune_diagnostic", "epochs": 1, "backbone_lr": 0.000005, "head_lr": 0.00005},
+  "optimizer": "AdamW",
+  "weight_decay": {"ordinary_weight": 0.0001, "LayerNorm_GRN_bias_1D": 0.0},
+  "precision": "bfloat16",
+  "loss": "BCEWithLogitsLoss",
+  "gradient_clip_norm": 5.0,
+  "gate": {"validation_AUROC": ">0.60", "probability_std": ">0", "positive_negative_gap": ">0", "finite": true, "skipped_steps": 0},
+  "if_fail": "one pretrained_cfg transform audit only",
+  "protected_test_access": false
+}

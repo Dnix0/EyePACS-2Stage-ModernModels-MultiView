@@ -1,0 +1,31 @@
+{
+  "decision": "PASS",
+  "root": "D:\\IDRiD_download",
+  "b_root": "D:\\IDRiD_download\\B. Disease Grading\\B. Disease Grading",
+  "primary_test": {
+    "n": 103,
+    "positive": 64,
+    "negative": 39,
+    "grade_counts": {
+      "0": 34,
+      "1": 5,
+      "2": 32,
+      "3": 19,
+      "4": 13
+    }
+  },
+  "supplementary_full": {
+    "n": 516,
+    "positive": 323,
+    "negative": 193,
+    "grade_counts": {
+      "0": 168,
+      "1": 25,
+      "2": 168,
+      "3": 93,
+      "4": 62
+    }
+  },
+  "patient_level_available": false,
+  "reason": "No patient identifier or eye-pair mapping is provided in the grading labels; image-level evaluation only unless an independently verified mapping is available."
+}

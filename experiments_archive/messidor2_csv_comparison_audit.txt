@@ -1,0 +1,69 @@
+====================================================================================================
+IMAGE_ROOT=D:\messidor2_download\IMAGES\IMAGES
+IMAGE_ROOT_EXISTS=True
+IMAGE_FILE_COUNT=1748
+IMAGE_EXAMPLES
+D:\messidor2_download\IMAGES\IMAGES\20051020_43808_0100_PP.png
+D:\messidor2_download\IMAGES\IMAGES\20051020_43832_0100_PP.png
+D:\messidor2_download\IMAGES\IMAGES\20051020_43882_0100_PP.png
+D:\messidor2_download\IMAGES\IMAGES\20051020_43906_0100_PP.png
+D:\messidor2_download\IMAGES\IMAGES\20051020_44261_0100_PP.png
+D:\messidor2_download\IMAGES\IMAGES\20051020_44284_0100_PP.png
+D:\messidor2_download\IMAGES\IMAGES\20051020_44338_0100_PP.png
+D:\messidor2_download\IMAGES\IMAGES\20051020_44349_0100_PP.png
+D:\messidor2_download\IMAGES\IMAGES\20051020_44400_0100_PP.png
+D:\messidor2_download\IMAGES\IMAGES\20051020_44431_0100_PP.png
+
+====================================================================================================
+PATH=D:\messidor2_download\messidor-2.csv
+EXISTS=True
+STATUS=READ_OK
+SHAPE=(874, 1)
+COLUMNS=['left;right ']
+
+HEAD
+                                          left;right 
+20051109_57451_0400_PP.png;20051109_57843_0400_PP.png
+20051109_59864_0400_PP.png;20051109_59751_0400_PP.png
+20051109_60031_0400_PP.png;20051109_59969_0400_PP.png
+20051110_33960_0400_PP.png;20051109_60136_0400_PP.png
+20051110_34071_0400_PP.png;20051110_34013_0400_PP.png
+
+NULL_COUNTS
+left;right     0
+
+UNIQUE_COUNTS
+left;right     874
+
+DUPLICATED_FULL_ROWS
+0
+
+====================================================================================================
+PATH=D:\messidor2_download\Messidor-2 DR Grades\messidor_data.csv
+EXISTS=True
+STATUS=READ_OK
+SHAPE=(1748, 4)
+COLUMNS=['image_id', 'adjudicated_dr_grade', 'adjudicated_dme', 'adjudicated_gradable']
+
+HEAD
+                  image_id  adjudicated_dr_grade  adjudicated_dme  adjudicated_gradable
+20051020_43808_0100_PP.png                   0.0              0.0                     1
+20051020_43832_0100_PP.png                   1.0              0.0                     1
+20051020_43882_0100_PP.png                   1.0              0.0                     1
+20051020_43906_0100_PP.png                   2.0              1.0                     1
+20051020_44261_0100_PP.png                   0.0              0.0                     1
+
+NULL_COUNTS
+image_id                0
+adjudicated_dr_grade    4
+adjudicated_dme         4
+adjudicated_gradable    0
+
+UNIQUE_COUNTS
+image_id                1748
+adjudicated_dr_grade       6
+adjudicated_dme            3
+adjudicated_gradable       2
+
+DUPLICATED_FULL_ROWS
+0

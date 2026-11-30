@@ -1,0 +1,1 @@
+V2 fixes Seed42 discovery. It detects the seed from RUN_COMPLETE.json/best_f1_metrics.json first, then from folder/file names. It also accepts the earlier exported S42 B8W2 validation filename. Run the V2 BAT and upload the two CSV files and one JSON created under analysis_convnext_joint_b8w2_3seed_validation_v2.

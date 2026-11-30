@@ -1,0 +1,19 @@
+EyePACS_2Stage_ModernModels_MultiView/
+├── configs/                 Locked experiment configurations
+├── src/
+│   ├── data/                Manifest dataset and split guards
+│   ├── models/              Modern architecture adapters
+│   ├── training/            Trainer, checkpoint, resume
+│   ├── evaluation/          Validation metrics and cascade
+│   ├── ensemble/            Original-3, New-3, New-4, New-5
+│   ├── multiview/           Reference and proposed pseudo-view method
+│   └── utils/               Hashes, logging, reproducibility
+├── scripts/                 CLI entrypoints by workflow
+├── data/
+│   ├── manifests/           Locked source-of-truth manifest
+│   └── audits/              Manifest audit package and summaries
+├── outputs/                 Generated artifacts, not source code
+├── docs/                    Protocol and migration documentation
+├── tests/                   Unit and smoke tests
+├── legacy_reference/        Read-only copied legacy code
+└── coauthor_packages/       Packages sent to the second author

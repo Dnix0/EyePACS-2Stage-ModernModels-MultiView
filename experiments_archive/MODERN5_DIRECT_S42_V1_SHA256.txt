@@ -1,0 +1,3 @@
+a78b7e4b09815436f4fbf45ae51d13491e2e2732fbf390ea799ab14aaa06bb5e  /mnt/data/MODERN5_DIRECT_S42_PROTOCOL_LOCK_V1.json
+857d1b2a79e178e689800d4a010a5addb9463f76083f1a0b24ffa901ff9bca8f  /mnt/data/run_modern5_direct_s42_v1.py
+0abc0294a5e5a648387ea68bbbfa7b0750ea363d081de14e15ecaee989cedb0e  /mnt/data/RUN_MODERN5_DIRECT_S42_V1.bat

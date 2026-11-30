@@ -1,0 +1,15 @@
+{
+  "policy": "MODERN5_MODELWISE_GATE_V1",
+  "rule": "Do not run the five models serially before model-specific gates pass.",
+  "models": ["convnextv2_base", "deit3_base_384", "swinv2_base_384", "maxvit_tiny_384", "visionlstm2_tiny_384"],
+  "per_model_gates": [
+    "pretrained config, head shape, output variance",
+    "balanced head-only probe with DenseNet121 positive control",
+    "short real-data full-finetuning diagnostic",
+    "one full validation epoch with finite outputs and AUROC > 0.60",
+    "only then full Seed42 Direct training"
+  ],
+  "failure_policy": "At most one architecture-grounded recovery and one pretrained-transform audit; no broad LR/loss/augmentation grid.",
+  "loss_policy": "Keep BCE until stable ranking is demonstrated.",
+  "protected_test_access": false
+}

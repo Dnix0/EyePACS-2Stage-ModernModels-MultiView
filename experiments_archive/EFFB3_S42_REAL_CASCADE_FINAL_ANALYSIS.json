@@ -1,0 +1,148 @@
+{
+  "decision": "NO_GO_AS_PRIMARY_HARD_CASCADE__KEEP_AS_SAFETY_SUPPLEMENT",
+  "alignment": {
+    "rows": 7026,
+    "duplicate_manifest_row": 0
+  },
+  "direct": {
+    "accuracy": 0.9165955024195844,
+    "precision": 0.8307692307692308,
+    "recall": 0.7147058823529412,
+    "specificity": 0.9650547123190963,
+    "f1": 0.7683794466403162,
+    "tn": 5468,
+    "fp": 198,
+    "fn": 388,
+    "tp": 972,
+    "auroc": 0.9171857805070492,
+    "pr_auc": 0.8381266430496944,
+    "brier": 0.06741737522986155
+  },
+  "real_cascade": {
+    "accuracy": 0.8953885567890691,
+    "precision": 0.7165627165627165,
+    "recall": 0.7602941176470588,
+    "specificity": 0.9278150370631839,
+    "f1": 0.7377809489832322,
+    "tn": 5257,
+    "fp": 409,
+    "fn": 326,
+    "tp": 1034
+  },
+  "delta": {
+    "accuracy": -0.021206945630515284,
+    "precision": -0.11420651420651429,
+    "recall": 0.045588235294117596,
+    "specificity": -0.03723967525591243,
+    "f1": -0.030598497657084
+  },
+  "paired_patient_cluster_bootstrap_5000_95ci": {
+    "accuracy": {
+      "diff": -0.021206945630515284,
+      "lo": -0.027330629091944295,
+      "hi": -0.014944491887275757
+    },
+    "precision": {
+      "diff": -0.11420651420651429,
+      "lo": -0.1352838631202552,
+      "hi": -0.09317497375428736
+    },
+    "recall": {
+      "diff": 0.045588235294117596,
+      "lo": 0.02781694931124313,
+      "hi": 0.06413124533929904
+    },
+    "specificity": {
+      "diff": -0.03723967525591243,
+      "lo": -0.04357936124044249,
+      "hi": -0.030876067419662253
+    },
+    "f1": {
+      "diff": -0.030598497657084,
+      "lo": -0.04642107022532563,
+      "hi": -0.014819751619896786
+    }
+  },
+  "mcnemar_exact": {
+    "direct_correct_cascade_wrong": 312,
+    "direct_wrong_cascade_correct": 163,
+    "p": 7.571439111401342e-12
+  },
+  "error_propagation": {
+    "stage1_blocking_fn": 274,
+    "stage2_fn_after_pass": 52,
+    "grade0_stage1_pass": 396,
+    "grade0_final_fp": 295,
+    "grade1_final_fp": 114
+  },
+  "patient_level": {
+    "n": 3513,
+    "direct": {
+      "accuracy": 0.901224025049815,
+      "precision": 0.7957559681697612,
+      "recall": 0.7566204287515763,
+      "specificity": 0.9433823529411764,
+      "f1": 0.7756948933419522,
+      "tn": 2566,
+      "fp": 154,
+      "fn": 193,
+      "tp": 600
+    },
+    "cascade": {
+      "accuracy": 0.865357244520353,
+      "precision": 0.6656314699792961,
+      "recall": 0.8108448928121059,
+      "specificity": 0.88125,
+      "f1": 0.7310972143263218,
+      "tn": 2397,
+      "fp": 323,
+      "fn": 150,
+      "tp": 643
+    },
+    "unilateral_n": 226,
+    "direct_unilateral_recall": 0.4336283185840708,
+    "cascade_unilateral_recall": 0.5176991150442478
+  },
+  "grade_detail": [
+    {
+      "grade": 0,
+      "n": 5134,
+      "direct_positive_rate": 0.027463965718737826,
+      "cascade_positive_rate": 0.05746007012076354,
+      "s1_pass": 0.07713283989092326,
+      "s2_positive": 0.4283209972730814
+    },
+    {
+      "grade": 1,
+      "n": 532,
+      "direct_positive_rate": 0.10714285714285714,
+      "cascade_positive_rate": 0.21428571428571427,
+      "s1_pass": 0.34210526315789475,
+      "s2_positive": 0.44548872180451127
+    },
+    {
+      "grade": 2,
+      "n": 1056,
+      "direct_positive_rate": 0.6581439393939394,
+      "cascade_positive_rate": 0.7083333333333334,
+      "s1_pass": 0.7556818181818182,
+      "s2_positive": 0.8768939393939394
+    },
+    {
+      "grade": 3,
+      "n": 157,
+      "direct_positive_rate": 0.9426751592356688,
+      "cascade_positive_rate": 0.9681528662420382,
+      "s1_pass": 0.9681528662420382,
+      "s2_positive": 0.9936305732484076
+    },
+    {
+      "grade": 4,
+      "n": 147,
+      "direct_positive_rate": 0.8775510204081632,
+      "cascade_positive_rate": 0.9115646258503401,
+      "s1_pass": 0.9251700680272109,
+      "s2_positive": 0.9659863945578231
+    }
+  ]
+}

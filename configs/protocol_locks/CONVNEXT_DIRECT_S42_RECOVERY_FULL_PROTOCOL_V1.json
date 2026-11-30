@@ -1,0 +1,19 @@
+{
+  "protocol": "CONVNEXT_DIRECT_S42_RECOVERY_FULL_V1",
+  "task": "direct",
+  "endpoint": "Grade 0-1 vs Grade 2-4",
+  "seed": 42,
+  "epochs_max": 25,
+  "early_stopping_patience": 10,
+  "warmup": {"epochs": 1, "scope": "head_only", "head_lr": 0.00005},
+  "full_finetuning": {"backbone_lr": 0.000005, "head_lr": 0.00005},
+  "weight_decay": {"ordinary_weight": 0.0001, "norm_GRN_bias_1D": 0.0},
+  "precision": "BF16",
+  "loss": "BCEWithLogitsLoss",
+  "gradient_clip_norm": 5.0,
+  "checkpoint_selection": "Validation Best-F1",
+  "threshold_selection": "Validation only",
+  "automatic_stop": "epoch>=1 and (AUROC<0.60 or class_gap<=0 or skipped_steps>0)",
+  "resume": "full checkpoint with model, optimizer, epoch, history, RNG, best, early stopping",
+  "protected_test_access": false
+}

@@ -1,0 +1,2 @@
+7afe9629a59786d8f0f05613272d2591725f13f9bd40bf06db0c2c625e9422a6  /mnt/data/export_convnext_bestf1_validation_metadata_v1.py
+4e38d5bd79496ccdc8ac38cf6ab89c4355a64f611d08b3df05c06d7aa40febac  /mnt/data/RUN_EXPORT_CONVNEXT_BESTF1_VALIDATION_METADATA_V1.bat

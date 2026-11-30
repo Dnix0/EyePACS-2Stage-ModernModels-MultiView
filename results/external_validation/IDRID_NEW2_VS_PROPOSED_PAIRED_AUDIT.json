@@ -1,0 +1,101 @@
+{
+  "decision": "PASS",
+  "input_paths": {
+    "maxvit": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\evaluation_external_idrid_official_test_20261024\\MAXVIT_IDRID_OFFICIAL_TEST_PREDICTIONS.csv",
+    "swinv2_sv": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\evaluation_external_idrid_official_test_20261024\\SWINV2_IDRID_OFFICIAL_TEST_PREDICTIONS.csv",
+    "proposed": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\evaluation_external_idrid_proposed_locked_v1\\PROPOSED_EQUAL_50_50_IDRID_OFFICIAL_TEST_LOCKED_PREDICTIONS.csv"
+  },
+  "n": 103,
+  "thresholds_new2": {
+    "n1": 0.42719353238741553,
+    "n2": 0.47837778429190314,
+    "ns": 0.5018836329709694
+  },
+  "paired": {
+    "Hard": {
+      "correction": 10,
+      "harm": 8,
+      "net": 2,
+      "discordant": 18,
+      "mcnemar_exact_p": 0.8145294189453125,
+      "grade0": {
+        "n": 34,
+        "new2_positive": 0,
+        "proposed_positive": 6,
+        "correction": 0,
+        "harm": 6
+      },
+      "grade1": {
+        "n": 5,
+        "new2_positive": 1,
+        "proposed_positive": 3,
+        "correction": 0,
+        "harm": 2
+      },
+      "grade2": {
+        "n": 32,
+        "new2_positive": 22,
+        "proposed_positive": 29,
+        "correction": 7,
+        "harm": 0
+      },
+      "grade3": {
+        "n": 19,
+        "new2_positive": 17,
+        "proposed_positive": 18,
+        "correction": 1,
+        "harm": 0
+      },
+      "grade4": {
+        "n": 13,
+        "new2_positive": 11,
+        "proposed_positive": 13,
+        "correction": 2,
+        "harm": 0
+      }
+    },
+    "Soft": {
+      "correction": 11,
+      "harm": 5,
+      "net": 6,
+      "discordant": 16,
+      "mcnemar_exact_p": 0.210113525390625,
+      "grade0": {
+        "n": 34,
+        "new2_positive": 0,
+        "proposed_positive": 3,
+        "correction": 0,
+        "harm": 3
+      },
+      "grade1": {
+        "n": 5,
+        "new2_positive": 0,
+        "proposed_positive": 2,
+        "correction": 0,
+        "harm": 2
+      },
+      "grade2": {
+        "n": 32,
+        "new2_positive": 20,
+        "proposed_positive": 27,
+        "correction": 7,
+        "harm": 0
+      },
+      "grade3": {
+        "n": 19,
+        "new2_positive": 15,
+        "proposed_positive": 17,
+        "correction": 2,
+        "harm": 0
+      },
+      "grade4": {
+        "n": 13,
+        "new2_positive": 11,
+        "proposed_positive": 13,
+        "correction": 2,
+        "harm": 0
+      }
+    }
+  },
+  "external_label_selection": false
+}

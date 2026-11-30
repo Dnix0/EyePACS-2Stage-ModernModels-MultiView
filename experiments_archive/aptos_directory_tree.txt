@@ -1,0 +1,2 @@
+D:\aptos2019-blindness-detection-processed\images_224
+D:\aptos2019-blindness-detection-processed\images_224_vst_retinex

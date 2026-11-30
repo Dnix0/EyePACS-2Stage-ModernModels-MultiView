@@ -1,0 +1,47 @@
+{
+  "protocol": "CONVNEXT_DIRECT_TWOSTAGE_MULTISEED_PREREQUISITES_V1",
+  "decision": "PASS_TO_RUN",
+  "blockers": [],
+  "jobs": [
+    {
+      "task": "direct",
+      "seed": 1234,
+      "script": "run_convnext_direct_s1234_recovery_full_v1.py",
+      "output": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_convnext_direct_s1234_recovery_full_v1"
+    },
+    {
+      "task": "stage1",
+      "seed": 1234,
+      "script": "run_convnext_stage1_s1234_recovery_full_v1.py",
+      "output": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_convnext_stage1_s1234_recovery_full_v1"
+    },
+    {
+      "task": "stage2",
+      "seed": 1234,
+      "script": "run_convnext_stage2_s1234_recovery_full_v1.py",
+      "output": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_convnext_stage2_s1234_recovery_full_v1"
+    },
+    {
+      "task": "direct",
+      "seed": 2025,
+      "script": "run_convnext_direct_s2025_recovery_full_v1.py",
+      "output": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_convnext_direct_s2025_recovery_full_v1"
+    },
+    {
+      "task": "stage1",
+      "seed": 2025,
+      "script": "run_convnext_stage1_s2025_recovery_full_v1.py",
+      "output": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_convnext_stage1_s2025_recovery_full_v1"
+    },
+    {
+      "task": "stage2",
+      "seed": 2025,
+      "script": "run_convnext_stage2_s2025_recovery_full_v1.py",
+      "output": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_convnext_stage2_s2025_recovery_full_v1"
+    }
+  ],
+  "manifest": {
+    "path": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\data\\manifests\\manifest_patient_splits_cached384_exact_png_2stage_v1.csv",
+    "sha256": "d0371f553a75517033d13d672888fb778602496cba4110894932b2d3b4f40433"
+  }
+}

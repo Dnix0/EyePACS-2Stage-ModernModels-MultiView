@@ -1,0 +1,11 @@
+18: SEED=42; BATCH=16; WORKERS=2; INPUT=256; MAX_EPOCHS=50; PATIENCE=10
+29: def set_seed(seed):
+30:  random.seed(seed); np.random.seed(seed); torch.manual_seed(seed); torch.cuda.manual_seed_all(seed)
+33: def seed_worker(wid):
+34:  s=(SEED+wid)%2**32; random.seed(s); np.random.seed(s); torch.manual_seed(s)
+95:  set_seed(SEED); device='cuda'; assert torch.cuda.is_available()
+102:  train_tf,val_tf=transforms(); g=torch.Generator().manual_seed(SEED)
+103:  train_loader=DataLoader(EyeDataset(tr,train_tf),batch_size=BATCH,shuffle=True,num_workers=WORKERS,pin_memory=True,persistent_workers=True,prefetch_factor=2,worker_init_fn=seed_worker,generator=g)
+104:  val_loader=DataLoader(EyeDataset(va,val_tf),batch_size=BATCH,shuffle=False,num_workers=WORKERS,pin_memory=True,persistent_workers=True,prefetch_factor=2,worker_init_fn=seed_worker)
+107:  config={'protocol':PROTOCOL,'model':MODEL_NAME,'seed':SEED,'batch_size':BATCH,'workers':WORKERS,'input_size':INPUT,'precision':'bfloat16','optimizer':'AdamW','lr':LR,'min_lr':MIN_LR,'weight_decay':WD,'warmup_epochs':WARMUP,'max_epochs':MAX_EPOCHS,'patience':PATIENCE,'drop_path':DROP_PATH,'loss':'BCEWithLogitsLoss raw binary targets','augmentation':'RandomResizedCrop + HFlip + RandAugment(2,9) + RandomErasing0.25','threshold_policy':'exact_unique_F1_then_recall_then_lower_threshold','manifest_sha256':sha256(MANIFEST),'primary_split':'validation','protected_internal_access':False,'protected_external_access':False}
+131:  result={'decision':'PASS','last_epoch':epoch,'best':best,'config':config}; (OUT/'RUN_COMPLETE.json').write_text(json.dumps(result,indent=2)); print(json.dumps(result,indent=2)); print('SwinV2 Base Direct Seed42 completed.')

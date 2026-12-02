@@ -1,5 +1,5 @@
 {
-  "note": "Large FP32/BF16 model weights (.pth, ~340-470 MB each) are excluded from Git tracking due to GitHub's 100 MB file limit. Exact SHA-256 cryptographic hashes for all locked 3-seed checkpoints are preserved below.",
+  "note": "Large FP32/BF16 model weights (.pth, ~340-470 MB each) are excluded from Git tracking due to GitHub's 100 MB file limit. Exact SHA-256 cryptographic hashes for all locked 3-seed checkpoints (Single-View Direct/Two-Stage, Multi-View Two-Stage, and Multi-View Direct) are preserved below.",
   "seeds": [
     42,
     1234,
@@ -454,6 +454,20 @@
         "sha256": "2363bacb45062f111abbd42f8274aedaaaf887d3c4daee0238ae53da81cdc15f"
       }
     },
-    "outputs_swinv2_mv_equalmean_twostage_3seed_validation_final": {}
+    "outputs_swinv2_mv_equalmean_twostage_3seed_validation_final": {},
+    "evaluation_external_messidor2_mv_direct_proposed_direct_locked_v1": {
+      "swinv2_mv_direct_42": {
+        "path": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_swinv2_mv_equalmean_direct_s42_v2opt_b4w4a4_batched\\best_f1.pth",
+        "sha256": "54d75a2d9e9fe1c58b03af90392b1a146f5592fda59cff59fea416dd6e252a6e"
+      },
+      "swinv2_mv_direct_1234": {
+        "path": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_swinv2_mv_equalmean_direct_s1234_v1_b4w4a4_batched\\best_f1.pth",
+        "sha256": "7be502879877764bad9abdcec3c0b290b3ffd03ba550423b159c61f2bab330fb"
+      },
+      "swinv2_mv_direct_2025": {
+        "path": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_swinv2_mv_equalmean_direct_s2025_v1_b4w4a4_batched\\best_f1.pth",
+        "sha256": "110edf60fe53cc98567af80db14c62a00f69da62c0fc405763ab9d1125d04721"
+      }
+    }
   }
 }

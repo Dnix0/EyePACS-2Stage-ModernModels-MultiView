@@ -1,0 +1,124 @@
+{
+  "decision": "LOCKED_FOR_EXTERNAL_EVALUATION",
+  "created_utc": "2026-12-01T17:03:36Z",
+  "scope": "Validation only (N=7026); no internal-test, holdout or external labels used",
+  "configuration": {
+    "swinv2_mv_direct": "mean_s p_mv_direct_s, s in {42,1234,2025}",
+    "proposed_direct": "0.5*p_maxvit_sv_direct_mean3 + 0.5*p_swinv2_mv_direct_mean3",
+    "threshold_policy": "exact unique F1 then recall then lower threshold"
+  },
+  "weights": {
+    "maxvit_sv": 0.5,
+    "swinv2_mv": 0.5
+  },
+  "thresholds": {
+    "swinv2_mv_direct_mean3": 0.33792351554923994,
+    "proposed_direct": 0.34042233601212496,
+    "maxvit_sv_direct_mean3_reference": 0.4974582865834236
+  },
+  "validation_reference": {
+    "swinv2_mv_direct_mean3": {
+      "threshold": 0.33792351554923994,
+      "n": 7026,
+      "accuracy": 0.9326786222601765,
+      "precision": 0.8644207066557108,
+      "recall": 0.7735294117647059,
+      "specificity": 0.9708789269325803,
+      "f1": 0.816453240201785,
+      "auroc": 0.9493755969560431,
+      "brier": 0.05304390846884887,
+      "nll": 0.1922309260946235,
+      "ece15": 0.012905140598114666,
+      "tn": 5501,
+      "fp": 165,
+      "fn": 308,
+      "tp": 1052,
+      "grade0_n": 5134,
+      "grade0_positive_rate": 0.016361511492014025,
+      "grade1_n": 532,
+      "grade1_positive_rate": 0.15225563909774437,
+      "grade2_n": 1056,
+      "grade2_positive_rate": 0.7215909090909091,
+      "grade2_recall": 0.7215909090909091,
+      "grade3_n": 157,
+      "grade3_positive_rate": 0.9617834394904459,
+      "grade3_recall": 0.9617834394904459,
+      "grade4_n": 147,
+      "grade4_positive_rate": 0.9455782312925171,
+      "grade4_recall": 0.9455782312925171,
+      "patient_n": 3513,
+      "patient_recall": 0.7969735182849937,
+      "patient_fn": 161
+    },
+    "proposed_direct": {
+      "threshold": 0.34042233601212496,
+      "n": 7026,
+      "accuracy": 0.939510389980074,
+      "precision": 0.8604471858134156,
+      "recall": 0.8205882352941176,
+      "specificity": 0.9680550653018002,
+      "f1": 0.8400451637184795,
+      "auroc": 0.957189946222047,
+      "brier": 0.04821641153547945,
+      "nll": 0.1759589663183605,
+      "ece15": 0.010709811364299807,
+      "tn": 5485,
+      "fp": 181,
+      "fn": 244,
+      "tp": 1116,
+      "grade0_n": 5134,
+      "grade0_positive_rate": 0.019477989871445268,
+      "grade1_n": 532,
+      "grade1_positive_rate": 0.15225563909774437,
+      "grade2_n": 1056,
+      "grade2_positive_rate": 0.7793560606060606,
+      "grade2_recall": 0.7793560606060606,
+      "grade3_n": 157,
+      "grade3_positive_rate": 0.9617834394904459,
+      "grade3_recall": 0.9617834394904459,
+      "grade4_n": 147,
+      "grade4_positive_rate": 0.9659863945578231,
+      "grade4_recall": 0.9659863945578231,
+      "patient_n": 3513,
+      "patient_recall": 0.832282471626734,
+      "patient_fn": 133
+    },
+    "new2_direct_f1_reference": 0.8311180609851446
+  },
+  "runs": {
+    "42": {
+      "run_complete": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_swinv2_mv_equalmean_direct_s42_v2opt_b4w4a4_batched\\RUN_COMPLETE.json",
+      "best_epoch": 6,
+      "protocol": "SWINV2_MV5_EQUALMEAN_DIRECT_S42_V1",
+      "manifest_sha256": "d0371f553a75517033d13d672888fb778602496cba4110894932b2d3b4f40433",
+      "checkpoint": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_swinv2_mv_equalmean_direct_s42_v2opt_b4w4a4_batched\\best_f1.pth",
+      "predictions": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_swinv2_mv_equalmean_direct_s42_v2opt_b4w4a4_batched\\best_f1_validation_predictions_swin_d.csv",
+      "predictions_sha256": "9761a4af94db4c8869e3cb5a660486e7849ea7a862c5c3069dbad24ac0c8688f"
+    },
+    "1234": {
+      "run_complete": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_swinv2_mv_equalmean_direct_s1234_v1_b4w4a4_batched\\RUN_COMPLETE.json",
+      "best_epoch": 18,
+      "protocol": "SWINV2_MV5_EQUALMEAN_DIRECT_S1234_V1",
+      "manifest_sha256": "d0371f553a75517033d13d672888fb778602496cba4110894932b2d3b4f40433",
+      "checkpoint": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_swinv2_mv_equalmean_direct_s1234_v1_b4w4a4_batched\\best_f1.pth",
+      "predictions": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_swinv2_mv_equalmean_direct_s1234_v1_b4w4a4_batched\\best_f1_validation_predictions.csv",
+      "predictions_sha256": "9832f6ee4abd207b9feec8d6a8ab0d3a797a14456eccb5e5b77a836a14d183cb"
+    },
+    "2025": {
+      "run_complete": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_swinv2_mv_equalmean_direct_s2025_v1_b4w4a4_batched\\RUN_COMPLETE.json",
+      "best_epoch": 8,
+      "protocol": "SWINV2_MV5_EQUALMEAN_DIRECT_S2025_V1",
+      "manifest_sha256": "d0371f553a75517033d13d672888fb778602496cba4110894932b2d3b4f40433",
+      "checkpoint": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_swinv2_mv_equalmean_direct_s2025_v1_b4w4a4_batched\\best_f1.pth",
+      "predictions": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\outputs_swinv2_mv_equalmean_direct_s2025_v1_b4w4a4_batched\\best_f1_validation_predictions.csv",
+      "predictions_sha256": "3d9494ba8900fecd6f1cc6942f5df9fafc64ebedbf35fade31f68999910244fb"
+    }
+  },
+  "maxvit_validation_source": {
+    "path": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\ensemble2_locked_outputs_20261109\\NEW2_VALIDATION_ROW_PREDICTIONS.csv",
+    "sha256": "99a5853a9167931531a390d33e705141cfbfd773f9c5e7657553295dcc7c9280"
+  },
+  "prohibited": [
+    "No threshold or weight reselection on external labels"
+  ]
+}

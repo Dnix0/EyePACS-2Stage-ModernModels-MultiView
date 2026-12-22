@@ -1,0 +1,126 @@
+{
+  "protocol": "MAXVIT_BASE384_3SEED_MEANPROB_VALIDATION_V1",
+  "decision": "PASS_TO_PROTOCOL_LOCK_REVIEW",
+  "protected_internal_access": false,
+  "protected_external_access": false,
+  "input_sha256": {
+    "42": "ef1c3c1aa58527f254c220219971e38ca5dfa22ae28d3816d145e409ba20c316",
+    "1234": "d70e393b25d7076a259ee1fb44a60cc2614acf6193571b10efe7b39663447431",
+    "2025": "a7e9e8a118865a45cd60b964fe831c3826e7190d7232905f9623d818900f27ca"
+  },
+  "alignment": {
+    "n": 7026,
+    "unique_keys": 7026
+  },
+  "mean_probability_metrics": {
+    "n": 7026,
+    "threshold": 0.4975006282329559,
+    "accuracy": 0.9392257329917449,
+    "precision": 0.8877805486284289,
+    "recall": 0.7852941176470588,
+    "specificity": 0.976173667490293,
+    "f1": 0.833398361295357,
+    "auroc": 0.9521136785988663,
+    "brier": 0.04975987046436432,
+    "nll": 0.18395549749322246,
+    "tn": 5531,
+    "fp": 135,
+    "fn": 292,
+    "tp": 1068,
+    "ece15": 0.011507852862821329
+  },
+  "grade_metrics": [
+    {
+      "grade": 0,
+      "n": 5134,
+      "positive_rate_or_recall": 0.014998052201012855,
+      "fn": 0,
+      "fp": 77,
+      "mean_probability": 0.04492341359958619
+    },
+    {
+      "grade": 1,
+      "n": 532,
+      "positive_rate_or_recall": 0.10902255639097744,
+      "fn": 0,
+      "fp": 58,
+      "mean_probability": 0.17165728965216898
+    },
+    {
+      "grade": 2,
+      "n": 1056,
+      "positive_rate_or_recall": 0.7395833333333334,
+      "fn": 275,
+      "fp": 0,
+      "mean_probability": 0.7032488531303989
+    },
+    {
+      "grade": 3,
+      "n": 157,
+      "positive_rate_or_recall": 0.9426751592356688,
+      "fn": 9,
+      "fp": 0,
+      "mean_probability": 0.9364791661026372
+    },
+    {
+      "grade": 4,
+      "n": 147,
+      "positive_rate_or_recall": 0.9455782312925171,
+      "fn": 8,
+      "fp": 0,
+      "mean_probability": 0.9293085088089633
+    }
+  ],
+  "patient_max": {
+    "n": 3513,
+    "threshold": 0.4975006282329559,
+    "accuracy": 0.9268431539994307,
+    "precision": 0.8631436314363143,
+    "recall": 0.8032786885245902,
+    "specificity": 0.9628676470588236,
+    "f1": 0.8321358589157414,
+    "auroc": 0.9469848768637341,
+    "brier": 0.05825821489884781,
+    "nll": 0.20941129239417428,
+    "tn": 2619,
+    "fp": 101,
+    "fn": 156,
+    "tp": 637
+  },
+  "patient_subgroups": {
+    "unilateral_positive": {
+      "n": 226,
+      "recall": 0.5176991150442478,
+      "fn": 109
+    },
+    "bilateral_positive": {
+      "n": 567,
+      "recall": 0.9171075837742504,
+      "fn": 47
+    }
+  },
+  "seed_probability_correlation": {
+    "probability_s42": {
+      "probability_s42": 1.0,
+      "probability_s1234": 0.9502368859159307,
+      "probability_s2025": 0.9505091743771982
+    },
+    "probability_s1234": {
+      "probability_s42": 0.9502368859159307,
+      "probability_s1234": 1.0,
+      "probability_s2025": 0.9622922448438893
+    },
+    "probability_s2025": {
+      "probability_s42": 0.9505091743771982,
+      "probability_s1234": 0.9622922448438893,
+      "probability_s2025": 1.0
+    }
+  },
+  "final_threshold": 0.4975006282329559,
+  "policy": {
+    "threshold_source": "three-seed mean Validation probability only",
+    "aggregation": "arithmetic mean",
+    "internal_accessed": false,
+    "next": "review and lock before Internal"
+  }
+}

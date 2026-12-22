@@ -1,0 +1,91 @@
+{
+  "EyePACS_Holdout": {
+    "pt_0.10": {
+      "refer_all": 0.1399,
+      "new2_hard_locked": 0.187,
+      "proposed_hard_locked": 0.1924,
+      "proposed_soft_at_pt": 0.1962
+    },
+    "pt_0.20": {
+      "refer_all": 0.0324,
+      "new2_hard_locked": 0.1774,
+      "proposed_hard_locked": 0.1845,
+      "proposed_soft_at_pt": 0.1871
+    },
+    "pt_0.30": {
+      "refer_all": -0.1058,
+      "new2_hard_locked": 0.1651,
+      "proposed_hard_locked": 0.1745,
+      "proposed_soft_at_pt": 0.1746
+    }
+  },
+  "Messidor2": {
+    "pt_0.10": {
+      "refer_all": 0.2296,
+      "new2_hard_locked": 0.204,
+      "proposed_hard_locked": 0.2735,
+      "proposed_soft_at_pt": 0.276,
+      "proposed_direct_locked": 0.2365
+    },
+    "pt_0.20": {
+      "refer_all": 0.1333,
+      "new2_hard_locked": 0.2031,
+      "proposed_hard_locked": 0.2663,
+      "proposed_soft_at_pt": 0.2654,
+      "proposed_direct_locked": 0.2346
+    },
+    "pt_0.30": {
+      "refer_all": 0.0095,
+      "new2_hard_locked": 0.2019,
+      "proposed_hard_locked": 0.2571,
+      "proposed_soft_at_pt": 0.2605,
+      "proposed_direct_locked": 0.2321
+    }
+  },
+  "IDRiD": {
+    "pt_0.10": {
+      "refer_all": 0.5793,
+      "new2_hard_locked": 0.4844,
+      "proposed_hard_locked": 0.5728,
+      "proposed_soft_at_pt": 0.5782,
+      "proposed_direct_locked": 0.562
+    },
+    "pt_0.20": {
+      "refer_all": 0.5267,
+      "new2_hard_locked": 0.483,
+      "proposed_hard_locked": 0.5607,
+      "proposed_soft_at_pt": 0.5485,
+      "proposed_direct_locked": 0.5485
+    },
+    "pt_0.30": {
+      "refer_all": 0.4591,
+      "new2_hard_locked": 0.4813,
+      "proposed_hard_locked": 0.5451,
+      "proposed_soft_at_pt": 0.5354,
+      "proposed_direct_locked": 0.5312
+    }
+  },
+  "APTOS2019": {
+    "pt_0.10": {
+      "refer_all": 0.3401,
+      "new2_hard_locked": 0.3817,
+      "proposed_hard_locked": 0.3943,
+      "proposed_soft_at_pt": 0.3923,
+      "proposed_direct_locked": 0.3941
+    },
+    "pt_0.20": {
+      "refer_all": 0.2576,
+      "new2_hard_locked": 0.3704,
+      "proposed_hard_locked": 0.3803,
+      "proposed_soft_at_pt": 0.3786,
+      "proposed_direct_locked": 0.3806
+    },
+    "pt_0.30": {
+      "refer_all": 0.1515,
+      "new2_hard_locked": 0.3558,
+      "proposed_hard_locked": 0.3623,
+      "proposed_soft_at_pt": 0.3621,
+      "proposed_direct_locked": 0.3632
+    }
+  }
+}

@@ -1,0 +1,4 @@
+# Preserve exact byte-for-byte SHA-256 digests across Windows, Linux, and macOS checkouts
+*.csv -text
+*.json -text
+*.png binary

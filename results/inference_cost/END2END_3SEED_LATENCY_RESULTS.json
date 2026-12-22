@@ -1,0 +1,135 @@
+{
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "pytorch": "2.10.0+cu128",
+    "timm": "1.0.27",
+    "python": "3.11.15",
+    "precision": "BF16 mixed precision (12 checkpoints resident online for full 3-seed 2-stage ensemble)",
+    "warmup_images": 20,
+    "timed_images": 100,
+    "batch_size": 1
+  },
+  "new2_3seed_end2end_batch1": {
+    "peak_allocated_vram_mib": 6193.6,
+    "peak_reserved_vram_mib": 6222.0,
+    "decode_rgb": {
+      "mean_ms": 63.74,
+      "sd_ms": 20.86,
+      "p50_ms": 64.35,
+      "p95_ms": 97.34,
+      "throughput_img_s_at_mean": 15.69
+    },
+    "cpu_preprocess_h2d": {
+      "mean_ms": 15.34,
+      "sd_ms": 3.11,
+      "p50_ms": 15.16,
+      "p95_ms": 19.9,
+      "throughput_img_s_at_mean": 65.17
+    },
+    "gpu_3seed_stage1": {
+      "mean_ms": 178.04,
+      "sd_ms": 16.41,
+      "p50_ms": 171.17,
+      "p95_ms": 211.66,
+      "throughput_img_s_at_mean": 5.62
+    },
+    "gpu_3seed_stage2": {
+      "mean_ms": 178.61,
+      "sd_ms": 10.75,
+      "p50_ms": 175.49,
+      "p95_ms": 194.84,
+      "throughput_img_s_at_mean": 5.6
+    },
+    "stage1_early_exit_total": {
+      "mean_ms": 257.12,
+      "sd_ms": 28.73,
+      "p50_ms": 254.21,
+      "p95_ms": 295.68,
+      "throughput_img_s_at_mean": 3.89
+    },
+    "worst_case_both_stages_total": {
+      "mean_ms": 435.73,
+      "sd_ms": 32.32,
+      "p50_ms": 432.91,
+      "p95_ms": 495.08,
+      "throughput_img_s_at_mean": 2.29
+    }
+  },
+  "proposed_3seed_end2end_batch1": {
+    "peak_allocated_vram_mib": 6285.3,
+    "peak_reserved_vram_mib": 6398.0,
+    "decode_rgb": {
+      "mean_ms": 44.0,
+      "sd_ms": 16.88,
+      "p50_ms": 43.91,
+      "p95_ms": 68.43,
+      "throughput_img_s_at_mean": 22.73
+    },
+    "cpu_preprocess_5view_h2d": {
+      "mean_ms": 51.9,
+      "sd_ms": 14.18,
+      "p50_ms": 50.77,
+      "p95_ms": 73.1,
+      "throughput_img_s_at_mean": 19.27
+    },
+    "gpu_3seed_stage1": {
+      "mean_ms": 274.59,
+      "sd_ms": 26.81,
+      "p50_ms": 274.37,
+      "p95_ms": 313.02,
+      "throughput_img_s_at_mean": 3.64
+    },
+    "gpu_3seed_stage2": {
+      "mean_ms": 198.13,
+      "sd_ms": 23.13,
+      "p50_ms": 194.69,
+      "p95_ms": 240.35,
+      "throughput_img_s_at_mean": 5.05
+    },
+    "stage1_early_exit_total": {
+      "mean_ms": 370.49,
+      "sd_ms": 46.41,
+      "p50_ms": 372.32,
+      "p95_ms": 445.65,
+      "throughput_img_s_at_mean": 2.7
+    },
+    "worst_case_both_stages_total": {
+      "mean_ms": 568.62,
+      "sd_ms": 58.13,
+      "p50_ms": 565.5,
+      "p95_ms": 674.5,
+      "throughput_img_s_at_mean": 1.76
+    },
+    "hard_cascade_routed_by_cohort": {
+      "EyePACS_Holdout": {
+        "pass_rate": 0.2368,
+        "analytical_mean_ms": 417.4,
+        "p50_ms": 392.25,
+        "p95_ms": 611.37,
+        "throughput_img_s": 2.4
+      },
+      "Messidor2": {
+        "pass_rate": 0.2907,
+        "analytical_mean_ms": 428.08,
+        "p50_ms": 401.21,
+        "p95_ms": 620.76,
+        "throughput_img_s": 2.34
+      },
+      "IDRiD": {
+        "pass_rate": 0.6699,
+        "analytical_mean_ms": 503.21,
+        "p50_ms": 530.9,
+        "p95_ms": 659.49,
+        "throughput_img_s": 1.99
+      },
+      "APTOS2019": {
+        "pass_rate": 0.5093,
+        "analytical_mean_ms": 471.39,
+        "p50_ms": 464.86,
+        "p95_ms": 644.97,
+        "throughput_img_s": 2.12
+      }
+    }
+  }
+}

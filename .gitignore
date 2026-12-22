@@ -5,7 +5,7 @@ __pycache__/
 .venv/
 venv/
 
-# Large model checkpoints & intermediate caches
+# Large model checkpoints & intermediate image caches
 *.pth
 *.pt
 *.ckpt
@@ -14,10 +14,9 @@ outputs_*/
 intermediate/
 *CACHE*/
 
-# Raw medical datasets & per-sample large prediction dumps
+# Raw medical datasets & archive bundles (never redistribute raw fundus images)
 data/raw/
 data/images/
-data/manifests/*.csv
-*ALIGNED_PREDICTIONS.csv
-*LOCKED_PREDICTIONS.csv
+*.jpeg
+*.jpg
 *.zip

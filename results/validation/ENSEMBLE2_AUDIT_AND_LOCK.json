@@ -1,0 +1,43 @@
+{
+  "decision": "PASS",
+  "created_utc": "2026-11-09T10:37:43Z",
+  "bootstrap_repetitions": 5000,
+  "files": {
+    "max_val": {
+      "path": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\analysis_maxvit_base384_3seed_meanprob_validation_v1\\MAXVIT_BASE384_3SEED_MEANPROB_VALIDATION.csv",
+      "sha256": "9d9676c8533a2339d7fac9f809e10ff5229834a0afe63001c703398b00bc035e"
+    },
+    "swin_val": {
+      "path": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\analysis_swinv2_base_3seed_meanprob_validation_v1\\SWINV2_BASE_3SEED_MEANPROB_VALIDATION.csv",
+      "sha256": "7f5925d26a4fa04b7ba32723203064fc5925194c3b21925ba8a6853eb771416a"
+    },
+    "max_test": {
+      "path": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\statistical_inputs\\MAXVIT_internal_test_LOCKED_PREDICTIONS.csv",
+      "sha256": "3c7889b164635a683772243ab7fe26dcf97014cba07f034dcf5e1b2f7cff5191"
+    },
+    "swin_test": {
+      "path": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\statistical_inputs\\SWINV2_internal_test_LOCKED_PREDICTIONS.csv",
+      "sha256": "4778157dd0c8cdaa69a8b1077e15133cf5c25460c8d896268315f2196a54ad0a"
+    },
+    "original3": {
+      "path": "C:\\Users\\User\\code\\EyePACS_2Stage_ModernModels_MultiView\\ensemble2_inputs\\CANONICAL_ORIGINAL3_INTERNAL_TEST_ROW_PREDICTIONS.csv",
+      "sha256": "b711651f6b14893712ce3ab8b725e9fdd78cc829e8e40f2a8c99af5011ef3b41"
+    }
+  },
+  "validation_n": 7026,
+  "internal_test_n": 3514,
+  "internal_positive": 680,
+  "internal_patients": 1757,
+  "original3_probability": "balanced_original3_probability",
+  "original3_threshold": 0.41,
+  "locks": {
+    "direct_e2_threshold": 0.40825151590009523,
+    "weight_maxvit": 0.5,
+    "weight_swinv2": 0.5,
+    "stage1_e2_threshold": 0.6559737796584766,
+    "stage2_e2_threshold": 0.478072897841533,
+    "soft_e2_threshold": 0.5018726266338526
+  },
+  "twostage_e2_validation_available": true,
+  "twostage_e2_internal_test_included": true
+}
